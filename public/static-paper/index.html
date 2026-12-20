@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metaphors of Civilization — The Century Replayed (Static HTML5 &amp; AJAX Paper)</title>
+    <meta
+      name="description"
+      content="Standalone static HTML5 and AJAX animated scientific paper exploring seven civilizational metaphors from the closing century to the true beginning of the next century."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to scientific narrative</a>
+
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="brand-group">
+          <a class="brand-link" href="#top">Metaphors of Civilization</a>
+          <span class="brand-sub">Static HTML5 · AJAX Scientific Edition</span>
+        </div>
+
+        <div class="masthead-controls">
+          <button type="button" class="ctrl-btn" id="btn-toggle-anim" aria-pressed="false">
+            Pause Motion
+          </button>
+          <button type="button" class="ctrl-btn" id="btn-replay-anim">
+            Replay Charts
+          </button>
+          <button type="button" class="ctrl-btn" id="btn-reload-ajax">
+            Reload AJAX
+          </button>
+          <button type="button" class="ctrl-btn" id="btn-export-json">
+            Export JSON
+          </button>
+          <a class="ctrl-btn ctrl-btn--primary" href="../">
+            Main Archive
+          </a>
+        </div>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="scroll-progress"></div>
+      </div>
+    </header>
+
+    <div class="ajax-bar" role="region" aria-label="AJAX data status and search">
+      <div id="ajax-status">
+        <span class="ajax-status-dot loading" id="ajax-dot" aria-hidden="true"></span>
+        <span id="ajax-status-text">Initializing AJAX requests to ./data/*.json…</span>
+      </div>
+      <div class="search-inline">
+        <label for="global-search" class="sr-only" style="position:absolute;left:-9999px;">Search paper</label>
+        <input
+          type="search"
+          id="global-search"
+          class="search-input"
+          placeholder="Search volumes, figs, refs…"
+          autocomplete="off"
+        />
+        <button type="button" class="ctrl-btn" id="btn-clear-search">Clear</button>
+      </div>
+    </div>
+
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <div>
+          <p class="kicker">Static HTML5 Monograph · 1926 → 2026 → 2126 Horizon</p>
+          <h1 class="hero-title">The Century Replayed</h1>
+          <p class="hero-subtitle">
+            Seven civilizational metaphors tracing the closing ledger of one century into the true beginning of the next.
+          </p>
+          <p class="hero-lead" id="hero-thesis">
+            Every complex civilizational failure hides behind a simple physical metaphor. Replay the dying century—its silted canals, crumbling wax seals, collapsing privacy curves, waiting queues, and stranded grids—through engineered locks, lattice-verified ledgers, premanufactured nuclear heat, and perpetual stewardship.
+          </p>
+          <div class="hero-actions">
+            <a class="ctrl-btn ctrl-btn--primary" href="#narrative-stream">Begin Reading Volumes I–VII</a>
+            <a class="ctrl-btn" href="#figures-lab">Explore Animated Diagrams</a>
+            <a class="ctrl-btn" href="#ajax-inspector">Inspect AJAX Archive</a>
+          </div>
+          <div class="hero-stat-strip">
+            <div>
+              <div class="hero-stat-value">7</div>
+              <div class="hero-stat-label">Allegory Volumes</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">37</div>
+              <div class="hero-stat-label">Cascade Locks</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">52×</div>
+              <div class="hero-stat-label">DAG Speedup</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">K ≥ 50</div>
+              <div class="hero-stat-label">SNP Collapse</div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-art">
+          <svg
+            id="hero-astrolabe-svg"
+            viewBox="0 0 420 340"
+            role="img"
+            aria-label="Animated century replay astrolabe converting a silted waterfall century into a rising lock-and-river century"
+          >
+            <defs>
+              <linearGradient id="riverGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#9A3412" />
+                <stop offset="48%" stop-color="#926220" />
+                <stop offset="100%" stop-color="#1E3A8A" />
+              </linearGradient>
+              <linearGradient id="dawnGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#EEF2FF" stop-opacity="0.95" />
+                <stop offset="100%" stop-color="#FBF9F5" stop-opacity="0.1" />
+              </linearGradient>
+            </defs>
+
+            <rect x="0" y="0" width="420" height="340" fill="#FBF9F5" />
+            <circle cx="210" cy="148" r="118" fill="url(#dawnGrad)" stroke="#DFD9CE" stroke-width="1" />
+
+            <!-- Outer slow orbital ring -->
+            <g class="anim-orbit" style="transform-origin: 210px 148px;">
+              <circle cx="210" cy="148" r="108" fill="none" stroke="#1E3A8A" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.55" />
+              <circle cx="210" cy="40" r="4.5" fill="#1E3A8A" />
+              <circle cx="318" cy="148" r="4.5" fill="#14532D" />
+              <circle cx="210" cy="256" r="4.5" fill="#9A3412" />
+              <circle cx="102" cy="148" r="4.5" fill="#926220" />
+            </g>
+
+            <!-- Inner counter-rotating dial -->
+            <g class="anim-orbit-rev" style="transform-origin: 210px 148px;">
+              <circle cx="210" cy="148" r="82" fill="none" stroke="#926220" stroke-width="1" stroke-dasharray="2 6" opacity="0.7" />
+              <polygon points="210,74 274,185 146,185" fill="none" stroke="#DFD9CE" stroke-width="1" />
+            </g>
+
+            <!-- Meridian axis -->
+            <line x1="210" y1="22" x2="210" y2="274" stroke="#1C1917" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.35" />
+            <line x1="76" y1="148" x2="344" y2="148" stroke="#1C1917" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.35" />
+
+            <!-- Swinging Century Pendulum -->
+            <g class="anim-pendulum">
+              <line x1="210" y1="62" x2="210" y2="210" stroke="#1C1917" stroke-width="1.8" />
+              <circle cx="210" cy="210" r="10" fill="#926220" stroke="#1C1917" stroke-width="1.2" />
+              <circle cx="210" cy="210" r="3.5" fill="#FBF9F5" />
+            </g>
+
+            <!-- Pivot crown -->
+            <circle cx="210" cy="62" r="5" fill="#1C1917" />
+
+            <!-- Epoch Labels inside astrolabe -->
+            <text x="92" y="138" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#9A3412" font-weight="600">END: 1926–2026</text>
+            <text x="92" y="162" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" fill="#78716C">Silt · Wax · Queue</text>
+
+            <text x="328" y="138" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#14532D" font-weight="600">START: 2026–2126</text>
+            <text x="328" y="162" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" fill="#78716C">Locks · Lattice · SMR</text>
+
+            <!-- Flowing Horizon River beneath -->
+            <path d="M 18 296 C 95 270, 145 318, 210 294 C 275 270, 325 312, 402 282" fill="none" stroke="url(#riverGrad)" stroke-width="3.2" />
+            <path d="M 18 296 C 95 270, 145 318, 210 294 C 275 270, 325 312, 402 282" fill="none" stroke="#FBF9F5" stroke-width="1.4" class="anim-flow" />
+
+            <!-- Moving packet along century river -->
+            <circle r="4.5" fill="#1E3A8A" stroke="#FBF9F5" stroke-width="1.5">
+              <animateMotion dur="7s" repeatCount="indefinite" path="M 18 296 C 95 270, 145 318, 210 294 C 275 270, 325 312, 402 282" />
+            </circle>
+
+            <!-- Stepping lock markers -->
+            <rect x="255" y="280" width="8" height="14" fill="#14532D" opacity="0.85" />
+            <rect x="295" y="274" width="8" height="14" fill="#1E3A8A" opacity="0.85" />
+            <rect x="335" y="268" width="8" height="14" fill="#1E3A8A" opacity="0.85" />
+
+            <text x="210" y="328" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#57534E" letter-spacing="1.4">
+              HINGE POINT · REPLAYED CONTINUOUS FLOW
+            </text>
+          </svg>
+          <figcaption class="hero-art-caption">
+            <span>FIG. 0 · Century-Turn Astrolabe</span>
+            <span>Live SVG Vector Animation</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wheel-section" aria-labelledby="wheel-title">
+      <div class="section-header">
+        <div>
+          <p class="kicker">Interactive Allegory Compass</p>
+          <h2 class="section-title" id="wheel-title">Seven Metaphors Around One Horizon</h2>
+        </div>
+        <p class="section-desc">
+          Select any node on the compass or directory row to jump directly into its scientific chapter, primary equation, and animated empirical diagram.
+        </p>
+      </div>
+
+      <div class="wheel-grid">
+        <div class="wheel-stage">
+          <svg
+            id="metaphor-wheel-svg"
+            viewBox="0 0 460 360"
+            role="img"
+            aria-label="Interactive orbital diagram of the seven civilizational metaphors"
+          ></svg>
+        </div>
+        <div class="metaphor-list" id="metaphor-directory">
+          <div class="loading-block">Loading 7-volume directory via AJAX…</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="layout-shell">
+      <aside class="toc-rail" aria-label="Paper navigation">
+        <p class="toc-heading">Table of Contents</p>
+        <ul class="toc-list" id="toc-list">
+          <li><a class="toc-link" href="#figures-lab"><span>Animated Diagrams</span><span class="toc-link-code">A–H</span></a></li>
+          <li><a class="toc-link" href="#ajax-inspector"><span>AJAX Data Explorer</span><span class="toc-link-code">JSON</span></a></li>
+        </ul>
+
+        <div class="rail-legend">
+          <div class="rail-legend-title">Epistemic Registers</div>
+          <div class="legend-row"><span class="legend-swatch" style="background:#14532D;"></span><span>Adopted Law</span></div>
+          <div class="legend-row"><span class="legend-swatch" style="background:#1E3A8A;"></span><span>Commercial Pathway</span></div>
+          <div class="legend-row"><span class="legend-swatch" style="background:#926220;"></span><span>Proposal</span></div>
+          <div class="legend-row"><span class="legend-swatch" style="background:#9A3412;"></span><span>Model / Design Target</span></div>
+        </div>
+      </aside>
+
+      <main id="main-content">
+        <div id="search-banner-slot"></div>
+
+        <!-- AJAX Narrative Volumes -->
+        <section id="narrative-stream" class="volume-stream" aria-label="Narrative volumes">
+          <div class="loading-block">Fetching narrative volumes from ./data/sections.json…</div>
+        </section>
+
+        <!-- Extended Animated SVG Scientific Figures Lab -->
+        <section id="figures-lab" class="figures-section" aria-labelledby="figures-heading">
+          <p class="kicker">Animated Empirical &amp; Conceptual Diagrams</p>
+          <h2 class="section-title" id="figures-heading">Extended Scientific Figures Lab (A–H)</h2>
+          <p class="section-desc" style="margin-top:0.5rem;margin-bottom:1.85rem;">
+            Every chart and structural schematic below is rendered dynamically as crisp animated SVG directly from live AJAX JSON payloads. Adjust the physical sliders to inspect how hydraulic drag, genomic uniqueness, quantum timelines, and perpetual compounding reshape outcomes.
+          </p>
+
+          <!-- Fig A: Cascade Canal -->
+          <article class="figure-panel">
+            <div class="figure-head">
+              <div>
+                <p class="figure-kicker">Figure A · Volume I · Hydraulic Allegory</p>
+                <h3 class="figure-title">Baltimore Cascade Canal Longitudinal Profile (~105 m Lift)</h3>
+                <p class="figure-subtitle">
+                  Reclaims the vertical drop of administrative remands into calibrated lock segments from Inner Harbor (0 m) along the US 40 trench to Woodlawn SSA (~105 m). Clean vector reconstruction.
+                </p>
+              </div>
+              <span class="register-tag" data-status="PROPOSAL">PROPOSAL</span>
+            </div>
+            <div class="figure-svg-wrap" id="svg-cascade-canal"></div>
+            <div class="control-bar">
+              <div class="slider-group">
+                <label for="slider-manning">
+                  <span>Procedural Roughness (Manning n)</span>
+                  <strong id="val-manning">0.025</strong>
+                </label>
+                <input type="range" id="slider-manning" min="0.012" max="0.120" step="0.002" value="0.025" />
+              </div>
+              <div class="readout-chip">
+                Channel Velocity: <strong id="out-manning-v">2.48 m/s</strong> ·
+                Flow Throughput: <strong id="out-manning-q">149.0 m³/s</strong>
+              </div>
+              <div class="readout-chip">
+                Regime: <strong id="out-manning-regime">Clear Engineered Locks</strong>
+              </div>
+            </div>
+            <p class="figure-note" id="note-cascade-canal">
+              Formula: Q = (1/n) · A · R^(2/3) · S^(1/2) (illustrative cross-section A = 60 m², R = 2.4 m, slope S = 0.0005).
+            </p>
+          </article>
+
+          <!-- Fig B: SSA Queue & Remands -->
+          <article class="figure-panel">
+            <div class="figure-head">
+              <div>
+                <p class="figure-kicker">Figure B · Volume I · Administrative Flow Record</p>
+                <h3 class="figure-title">SSA Queue Waits, Deaths &amp; Federal Court Remand Waterfall (FY2018–FY2024)</h3>
+                <p class="figure-subtitle">
+                  Dual-panel comparative series contrasting processing wait days against court remand percentages cited in the source archive.
+                </p>
+              </div>
+              <span class="register-tag" data-status="PROPOSAL">VERIFY SOURCE</span>
+            </div>
+            <div class="figure-svg-wrap" id="svg-ssa-remands"></div>
+            <p class="figure-note" id="note-ssa-remands"></p>
+          </article>
+
+          <!-- Fig C & D side-by-side -->
+          <div class="figure-grid-2">
+            <!-- Fig C: Genomic Privacy Decay -->
+            <article class="figure-panel">
+              <div class="figure-head">
+                <div>
+                  <p class="figure-kicker">Figure C · Volume VI · Privacy Theory</p>
+                  <h3 class="figure-title">Genomic Re-Identification Decay Curve</h3>
+                  <p class="figure-subtitle">P(ID) across MAF 0.10–0.50 crosses &gt;99.99% at K ≥ 50 SNPs.</p>
+                </div>
+                <span class="register-tag" data-status="MODEL / SIMULATION">EMPIRICAL MODEL</span>
+              </div>
+              <div class="figure-svg-wrap" id="svg-genomic-decay"></div>
+              <div class="control-bar">
+                <div class="slider-group">
+                  <label for="slider-snp">
+                    <span>Inspect SNP Count (K)</span>
+                    <strong id="val-snp">50 SNPs</strong>
+                  </label>
+                  <input type="range" id="slider-snp" min="0" max="80" step="1" value="50" />
+                </div>
+                <div class="readout-chip">
+                  MAF 0.35 P(ID): <strong id="out-snp-p35">99.99%</strong>
+                </div>
+              </div>
+            </article>
+
+            <!-- Fig D: DAG Latency -->
+            <article class="figure-panel">
+              <div class="figure-head">
+                <div>
+                  <p class="figure-kicker">Figure D · Volume VI · Concurrency Benchmark</p>
+                  <h3 class="figure-title">Deterministic DAG Execution Latency (Log-Log)</h3>
+                  <p class="figure-subtitle">1k &amp; 10k nodes across 1–64 cores · 52× speedup · 0 deadlocks.</p>
+                </div>
+                <span class="register-tag" data-status="MODEL / SIMULATION">BENCHMARK</span>
+              </div>
+              <div class="figure-svg-wrap" id="svg-dag-latency"></div>
+              <p class="figure-note">
+                10,000-node DAG execution falls from 6,400 ms (1 core) to 123 ms (64 cores). Dashed guide marks ideal linear scaling.
+              </p>
+            </article>
+          </div>
+
+          <!-- Fig D2: Interactive Merkle DAG vs Tree Tamper Simulator -->
+          <article class="figure-panel">
+            <div class="figure-head">
+              <div>
+                <p class="figure-kicker">Figure D-2 · Volume VI · Structural Allegory</p>
+                <h3 class="figure-title">Woven Merkle DAG Tapestry vs. Tamper Propagation</h3>
+                <p class="figure-subtitle">
+                  Toggle a simulated byte mutation on Record Node B to watch cryptographic hash invalidation ripple through every downstream ancestor—demonstrating tamper-evident custody under FRE 902(13)–(14) &amp; RFC 9162.
+                </p>
+              </div>
+              <button type="button" class="ctrl-btn" id="btn-toggle-tamper" aria-pressed="false">
+                Simulate Tamper on Node B
+              </button>
+            </div>
+            <div class="figure-svg-wrap" id="svg-merkle-dag"></div>
+            <p class="figure-note" id="note-merkle-dag">
+              State: INTACT — All 6 ledger vertices verify continuously under ML-DSA-87 lattice root hash.
+            </p>
+          </article>
+
+          <!-- Fig E: Mosca's Inequality -->
+          <article class="figure-panel">
+            <div class="figure-head">
+              <div>
+                <p class="figure-kicker">Figure E · Volume VI · Post-Quantum Horizon</p>
+                <h3 class="figure-title">Mosca’s Inequality: X + Y &gt; Z Quantum Risk Window</h3>
+                <p class="figure-subtitle">
+                  Compare confidentiality shelf-life (X) plus migration duration (Y) against estimated years to Cryptographically Relevant Quantum Computing (Z).
+                </p>
+              </div>
+              <span class="register-tag" data-status="ADOPTED LAW">FIPS 203–205</span>
+            </div>
+            <div class="figure-svg-wrap" id="svg-mosca"></div>
+            <div class="control-bar">
+              <div class="slider-group">
+                <label for="slider-mosca-x"><span>Shelf Life X (yrs)</span><strong id="val-mosca-x">25</strong></label>
+                <input type="range" id="slider-mosca-x" min="5" max="60" step="1" value="25" />
+              </div>
+              <div class="slider-group">
+                <label for="slider-mosca-y"><span>Migration Y (yrs)</span><strong id="val-mosca-y">7</strong></label>
+                <input type="range" id="slider-mosca-y" min="1" max="15" step="1" value="7" />
+              </div>
+              <div class="slider-group">
+                <label for="slider-mosca-z"><span>CRQC Horizon Z (yrs)</span><strong id="val-mosca-z">15</strong></label>
+                <input type="range" id="slider-mosca-z" min="5" max="40" step="1" value="15" />
+              </div>
+              <div class="readout-chip">
+                Window: <strong id="out-mosca-status">X + Y = 32 &gt; 15 (URGENT)</strong>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fig F: D3-AG01 + Mortality Risk -->
+          <div class="figure-grid-2">
+            <article class="figure-panel">
+              <div class="figure-head">
+                <div>
+                  <p class="figure-kicker">Figure F-1 · Volume III · Molecular Modeling</p>
+                  <h3 class="figure-title">D3-AG01 Selectivity Panel (Ki, nM Log Scale)</h3>
+                  <p class="figure-subtitle">Conceptual target only: 240× D3/D2 ratio; β-arrestin2 Emax = 11.6%.</p>
+                </div>
+                <span class="register-tag" data-status="MODEL / SIMULATION">MODEL ONLY</span>
+              </div>
+              <div class="figure-svg-wrap" id="svg-d3-panel"></div>
+            </article>
+
+            <article class="figure-panel">
+              <div class="figure-head">
+                <div>
+                  <p class="figure-kicker">Figure F-2 · Volume III · Epidemiologic Context</p>
+                  <h3 class="figure-title">Relative Mortality Risk Ratios (Baseline = 1.0×)</h3>
+                  <p class="figure-subtitle">Powell et al. (2024) values cited in source archive [VERIFY].</p>
+                </div>
+                <span class="register-tag" data-status="PROPOSAL">VERIFY DOI</span>
+              </div>
+              <div class="figure-svg-wrap" id="svg-mortality-risk"></div>
+            </article>
+          </div>
+
+          <!-- Fig G: Perpetual Compounding Curve -->
+          <article class="figure-panel">
+            <div class="figure-head">
+              <div>
+                <p class="figure-kicker">Figure G · Volume II &amp; VII · The Redwood Ledger</p>
+                <h3 class="figure-title">Intergenerational Compounding Aqueduct (V₀ · (1 + r)^t)</h3>
+                <p class="figure-subtitle">
+                  Illustrative compounding curve contrasting a $500M endowment anchor against the 5% smoothed annual fiduciary payout weir (D(t) ≤ 0.05 · avg₅).
+                </p>
+              </div>
+              <span class="register-tag" data-status="PROPOSAL">CONCEPT MODEL</span>
+            </div>
+            <div class="figure-svg-wrap" id="svg-compounding"></div>
+            <div class="control-bar">
+              <div class="slider-group">
+                <label for="slider-rate"><span>Gross Return r (%/yr)</span><strong id="val-rate">7.0%</strong></label>
+                <input type="range" id="slider-rate" min="4.0" max="9.5" step="0.5" value="7.0" />
+              </div>
+              <div class="slider-group">
+                <label for="slider-years"><span>Horizon t (years)</span><strong id="val-years">100 yrs</strong></label>
+                <input type="range" id="slider-years" min="25" max="150" step="5" value="100" />
+              </div>
+              <div class="readout-chip">
+                Year-t Principal (5% draw): <strong id="out-comp-val">—</strong>
+              </div>
+            </div>
+            <p class="figure-note">
+              Net real growth after a 5% annual distribution weir reflects (r − 5%). Conceptual mathematical illustration, not investment advice or guaranteed return.
+            </p>
+          </article>
+
+          <!-- Fig H: Century Replayed Synthesis -->
+          <article class="figure-panel">
+            <div class="figure-head">
+              <div>
+                <p class="figure-kicker">Figure H · Epilogue · Closing vs. Opening Century</p>
+                <h3 class="figure-title">The Century Replayed: Six Structural Transitions</h3>
+                <p class="figure-subtitle">
+                  Side-by-side synthesis translating every closing-century bottleneck into its next-century engineered mechanism.
+                </p>
+              </div>
+              <span class="register-tag" data-status="DESIGN TARGET">2026–2126</span>
+            </div>
+            <div style="overflow-x:auto;">
+              <table class="replay-table" id="replay-table">
+                <thead>
+                  <tr>
+                    <th>Domain</th>
+                    <th>Closing Century (End)</th>
+                    <th>Next Century Replayed (Real Beginning)</th>
+                  </tr>
+                </thead>
+                <tbody id="replay-tbody"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- Dynamic AJAX Archive Explorer -->
+        <section id="ajax-inspector" class="inspector-section" aria-labelledby="inspector-title">
+          <p class="kicker">Live AJAX JSON Inspector</p>
+          <h2 class="section-title" id="inspector-title">Underlying Datasets, Figures &amp; Public Registry</h2>
+          <p class="section-desc" style="margin-top:0.45rem;">
+            Browse and filter all datasets loaded asynchronously via native browser <code>fetch()</code> requests. Zero server state, zero private emails or home addresses exposed.
+          </p>
+
+          <div class="tab-strip" role="tablist" aria-label="AJAX data tabs">
+            <button type="button" class="tab-btn active" role="tab" data-tab="figs" aria-selected="true">FIG. 1–25 Catalog</button>
+            <button type="button" class="tab-btn" role="tab" data-tab="petitions" aria-selected="false">5 Petitions × Cyber</button>
+            <button type="button" class="tab-btn" role="tab" data-tab="zinc" aria-selected="false">Zinc HIV-1 (5)</button>
+            <button type="button" class="tab-btn" role="tab" data-tab="trust" aria-selected="false">13-Project Ledger</button>
+            <button type="button" class="tab-btn" role="tab" data-tab="registry" aria-selected="false">Public Registry &amp; CUSIP</button>
+            <button type="button" class="tab-btn" role="tab" data-tab="umgc" aria-selected="false">UMGC 120-Cr Map</button>
+            <button type="button" class="tab-btn" role="tab" data-tab="refs" aria-selected="false">Bibliography</button>
+          </div>
+
+          <div class="inspector-box" id="inspector-output">
+            <div class="loading-block">Waiting for AJAX data payloads…</div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="paper-footer">
+      <div class="footer-inner">
+        <div>
+          <h2 class="footer-title">Metaphors of Civilization · The Century Replayed</h2>
+          <p class="footer-copy">
+            Standalone Static HTML5 + AJAX scientific edition. Designed to run directly over HTTP without React or bundler compilation, while remaining cross-linked with the main Unified Monograph &amp; Energy Infrastructure Archive.
+          </p>
+        </div>
+        <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+          <a class="ctrl-btn" href="#top">Back to Top</a>
+          <a class="ctrl-btn ctrl-btn--primary" href="../">Return to Main Archive</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

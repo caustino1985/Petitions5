@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'react';
 import { BlueprintsView } from './components/BlueprintsView';
+import { CenturyPaperView } from './components/CenturyPaperView';
 import { EvidenceView } from './components/EvidenceView';
 import { ExportPanel } from './components/ExportPanel';
 import { NarrativeView } from './components/NarrativeView';
 import { PetitionsView } from './components/PetitionsView';
 import { TopNav, type ActiveTab } from './components/TopNav';
 
-const VALID_TABS: ActiveTab[] = ['narrative', 'petitions', 'blueprints', 'evidence', 'export'];
+const VALID_TABS: ActiveTab[] = ['narrative', 'century', 'petitions', 'blueprints', 'evidence', 'export'];
 
 function getInitialTab(): ActiveTab {
   if (typeof window === 'undefined') return 'narrative';
@@ -50,6 +51,7 @@ export default function App() {
 
       <main className="flex-1">
         {activeTab === 'narrative' && <NarrativeView onNavigateTab={handleSelectTab} />}
+        {activeTab === 'century' && <CenturyPaperView />}
         {activeTab === 'petitions' && <PetitionsView />}
         {activeTab === 'blueprints' && <BlueprintsView />}
         {activeTab === 'evidence' && <EvidenceView />}
@@ -69,6 +71,9 @@ export default function App() {
           <div className="flex flex-wrap gap-5 font-mono text-[10px] uppercase tracking-[0.1em] text-caption">
             <button type="button" onClick={() => handleSelectTab('narrative')} className="hover:text-lapis">
               Narrative
+            </button>
+            <button type="button" onClick={() => handleSelectTab('century')} className="hover:text-lapis">
+              Century Paper
             </button>
             <button type="button" onClick={() => handleSelectTab('petitions')} className="hover:text-lapis">
               Petitions

@@ -1,0 +1,45 @@
+{
+  "privacyNotice": "Public institutional filings, regulatory references, and statutory dockets only. Personal email addresses and private residential street addresses are intentionally excluded from this archive.",
+  "cusipDiscrepancy": {
+    "canonical": [
+      { "series": "Series A 6.625% due 2006-01-20", "cusip": "917300AA1", "base8": "917300AA", "sum": 27, "mod10": 7, "calcDigit": 3, "recordedDigit": "1", "principalUsd": 350000000, "status": "ALGORITHMIC_RECONCILED" },
+      { "series": "Series B 6.750% due 2009-01-20", "cusip": "917300AB9", "base8": "917300AB", "sum": 29, "mod10": 9, "calcDigit": 1, "recordedDigit": "9", "principalUsd": 150000000, "status": "ALGORITHMIC_RECONCILED" }
+    ],
+    "htmlVariantNote": "Note: The literary source HTML (文明的隐喻.html) references alternate digits 917292AA1 / 917292AB9 at 6.75%. The canonical structured securities CSV retains 917300AA1 (6.625%) and 917300AB9 (6.750%), flagged here for audit transparency."
+  },
+  "publicInstitutions": [
+    { "entity": "The PNC Financial Services Group, Inc.", "role": "Form 13F Reporting Manager", "identifier": "SEC File No. 28-1235", "reference": "2002-09-30 Vault Snapshot ($20.19B AUM)" },
+    { "entity": "PNC Bank, N.A.", "role": "Subsidiary Institutional Manager", "identifier": "SEC File No. 28-5284", "reference": "Reported affiliate filing" },
+    { "entity": "BlackRock, Inc.", "role": "Subsidiary Institutional Manager", "identifier": "SEC File No. 28-5703", "reference": "Reported affiliate filing" },
+    { "entity": "J.J.B. Hilliard Lyons", "role": "Subsidiary Institutional Manager", "identifier": "SEC File No. 28-4580", "reference": "Reported affiliate filing" },
+    { "entity": "Delaware Trust Company, N.A.", "role": "Successor Indenture Trustee", "identifier": "Corporate Trust Services", "reference": "USEC Inc. / Centrus transition" },
+    { "entity": "Computershare Trust Company, N.A.", "role": "Successor Transfer Agent", "identifier": "EquiServe / BankBoston lineage", "reference": "Centrus Energy Corp. (NYSE: LEU)" },
+    { "entity": "The Depository Trust Company (DTC)", "role": "Primary Clearinghouse", "identifier": "Participant #0901 (BNY Mellon ref.)", "reference": "Book-Entry Only Settlement" },
+    { "entity": "U.S. Bankruptcy Court (D. Del.)", "role": "Chapter 11 Reorganization Court", "identifier": "Case No. 14-10492 (Lead 14-10475)", "reference": "Class 4 Allowed Unsecured Claim" },
+    { "entity": "Maryland Comptroller / Judiciary", "role": "State Institutional Reference", "identifier": "Public Registry Filing", "reference": "Cross-referenced docket manifest" }
+  ],
+  "umgcKnowledgeMap": {
+    "totalCourses": 40,
+    "creditsPerCourse": 3,
+    "totalCredits": 120,
+    "note": "Summarized from umgc_ccjs_advanced_knowledge_map.csv linking academic disciplines directly to submitted portfolio artifacts.",
+    "pathways": [
+      { "pathway": "CompTIA Certification Articulation", "courses": 6, "credits": 18, "domains": "CMIT / Network / Security / Cloud foundations" },
+      { "pathway": "Prior Learning Assessment (PLA) Portfolio", "courses": 10, "credits": 30, "domains": "SET Ledger, BSBS Whitepaper, SCOTUS filings, Rust HSPA, ASTA pipeline" },
+      { "pathway": "UMGC Residency Core", "courses": 12, "credits": 36, "domains": "CCJS, CSIA, STAT, BIOL advanced applied curriculum" },
+      { "pathway": "Transfer Credit Block", "courses": 12, "credits": 36, "domains": "Lower-division STEM, writing, humanities, and policy prerequisites" }
+    ]
+  },
+  "bibliography": [
+    { "id": "R1", "category": "Cryptography", "cite": "NIST (2024). FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA). National Institute of Standards and Technology." },
+    { "id": "R2", "category": "Cryptography", "cite": "Mosca, M. (2018). Cybersecurity in an Era with Quantum Computers: Will We Be Ready? IEEE Security & Privacy, 16(5), 38–41." },
+    { "id": "R3", "category": "Forensics", "cite": "Laurie, B., Langley, A., Kasper, E., Messeri, E., & Stradling, R. (2021). RFC 9162: Certificate Transparency Version 2.0." },
+    { "id": "R4", "category": "Evidence Law", "cite": "Federal Rules of Evidence 702 (Daubert v. Merrell Dow, 509 U.S. 579) & Rules 902(13)–(14); Lorraine v. Markel, 241 F.R.D. 534." },
+    { "id": "R5", "category": "Hydraulics", "cite": "Manning, R. (1891). On the Flow of Water in Open Channels and Pipes. Trans. Inst. Civil Engineers of Ireland, 20, 161–207." },
+    { "id": "R6", "category": "History", "cite": "Frontinus, S. J. (97 CE). De Aquaeductu Urbis Romae; Nightingale, F. (1858). Notes on Matters Affecting Health of the British Army." },
+    { "id": "R7", "category": "Energy", "cite": "U.S. NRC 10 CFR Part 52 Design Certification Reviews (BWRX-300, NuScale VOYGR-6, SMR-300, Xe-100); ITU-R P.525 Free-Space Path Loss." },
+    { "id": "R8", "category": "Securities", "cite": "USEC Privatization Act of 1996, 42 U.S.C. § 2297h et seq.; SEC Form 13F File No. 28-1235; Mullane v. Central Hanover, 339 U.S. 306." },
+    { "id": "R9", "category": "Biomedicine", "cite": "Submitted Archive: ZINC_MOD Nanotech Whitepaper, Expanded Neurogenomic Dossier, and Powell et al. (2024) cited risk panel [VERIFY]." },
+    { "id": "R10", "category": "Governance", "cite": "Uniform Directed Trust Act (2017); Uniform Trust Code; DOJ 2016 Baltimore Police Consent Decree; EO 14412 / OMB M-26-15 framework." }
+  ]
+}

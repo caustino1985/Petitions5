@@ -1,7 +1,7 @@
 import { Download, Menu, X } from 'lucide-react';
 import { useState } from 'react';
 
-export type ActiveTab = 'narrative' | 'petitions' | 'blueprints' | 'evidence' | 'export';
+export type ActiveTab = 'narrative' | 'century' | 'petitions' | 'blueprints' | 'evidence' | 'export';
 
 interface TopNavProps {
   activeTab: ActiveTab;
@@ -12,6 +12,7 @@ interface TopNavProps {
 
 const NAV_ITEMS: Array<{ id: ActiveTab; label: string }> = [
   { id: 'narrative', label: 'Narrative' },
+  { id: 'century', label: 'Century Paper' },
   { id: 'petitions', label: 'Petitions' },
   { id: 'blueprints', label: 'Blueprints' },
   { id: 'evidence', label: 'Evidence' },

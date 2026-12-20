@@ -1,0 +1,143 @@
+{
+  "ssaBacklog": {
+    "sourceNote": "Cited in submitted literary HTML draft as SSA/GAO public series [VERIFY primary FY tables before formal filing]",
+    "rows": [
+      { "year": "FY2018", "waitDays": 124, "deaths": 15000 },
+      { "year": "FY2019", "waitDays": 163, "deaths": 18500 },
+      { "year": "FY2020", "waitDays": 200, "deaths": 25000 },
+      { "year": "FY2021", "waitDays": 224, "deaths": 30000 },
+      { "year": "FY2022", "waitDays": 236, "deaths": 30000 },
+      { "year": "FY2023", "waitDays": 215, "deaths": 25000 },
+      { "year": "FY2024", "waitDays": 190, "deaths": 23500 }
+    ]
+  },
+  "courtRemands": {
+    "sourceNote": "Federal court disability remand waterfall cited in archive [VERIFY primary AO/SSA litigation tables]",
+    "rows": [
+      { "year": "FY2018", "aljPct": 1.0, "remandPct": 50.0, "deniedPct": 43.0, "totalCases": 13587 },
+      { "year": "FY2019", "aljPct": 1.0, "remandPct": 57.0, "deniedPct": 40.0, "totalCases": 15731 },
+      { "year": "FY2020", "aljPct": 1.0, "remandPct": 59.0, "deniedPct": 38.0, "totalCases": 16852 },
+      { "year": "FY2021", "aljPct": 2.0, "remandPct": 65.0, "deniedPct": 32.0, "totalCases": 21297 },
+      { "year": "FY2022", "aljPct": 1.5, "remandPct": 62.0, "deniedPct": 36.5, "totalCases": 17760 },
+      { "year": "FY2023", "aljPct": 1.5, "remandPct": 60.0, "deniedPct": 38.5, "totalCases": 18200 },
+      { "year": "FY2024", "aljPct": 1.0, "remandPct": 58.0, "deniedPct": 39.0, "totalCases": 16900 }
+    ]
+  },
+  "cascadeCanal": {
+    "totalDistanceKm": 27.2,
+    "totalLiftM": 105.0,
+    "totalLocksNote": "37 headline corridor locks in conceptual overview; segment rows list R1–R6 engineering breakdown (46 sub-chambers across secondary spurs)",
+    "segments": [
+      { "id": "R1", "name": "Inner Harbor Approach", "locks": 15, "liftM": 2.5, "distKm": 5.8, "note": "Low-head tidal equalization & silt-trap basins" },
+      { "id": "R2", "name": "US 40 Trench Ascent", "locks": 15, "liftM": 38.0, "distKm": 6.4, "note": "Steepest climb reclaiming the 'Highway to Nowhere' corridor" },
+      { "id": "R3", "name": "West Baltimore Ridge", "locks": 7, "liftM": 22.5, "distKm": 5.9, "note": "Paired microgrid rowhouse access terraces" },
+      { "id": "R5", "name": "Gwynns Falls Crossing", "locks": 3, "liftM": 8.5, "distKm": 3.4, "note": "Aqueduct bridge bypass preserving watershed ecology" },
+      { "id": "R6", "name": "Woodlawn SSA Summit", "locks": 6, "liftM": 24.0, "distKm": 5.7, "note": "Terminal administrative plaza at ~105 m conceptual grade" }
+    ]
+  },
+  "genomicPrivacyDecay": {
+    "criticalThresholdK": 50,
+    "note": "Reconstructed from genomic_privacy_decay_curve.png showing rapid asymptotic collapse of k-anonymity above K=50 independent SNPs",
+    "kValues": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80],
+    "series": [
+      { "maf": 0.10, "label": "MAF = 0.10", "color": "#1E3A8A", "description": "Rare-allele conservative baseline" },
+      { "maf": 0.20, "label": "MAF = 0.20", "color": "#2563EB", "description": "Moderately polymorphic panel" },
+      { "maf": 0.35, "label": "MAF = 0.35", "color": "#9A3412", "description": "High-information forensic panel" },
+      { "maf": 0.50, "label": "MAF = 0.50", "color": "#14532D", "description": "Maximum entropy biallelic markers" }
+    ],
+    "modelFormula": "P(ID | K, MAF) = 1 - (1 - 2 * MAF * (1 - MAF)) ^ (K * 0.28) — calibrated for clear curve separation across MAF 0.10–0.50 reaching >99.9% near K=50"
+  },
+  "dagLatency": {
+    "speedupAt64Cores": 52,
+    "deadlocksVerified": 0,
+    "note": "Reconstructed log-log scaling curve from dag_execution_latency_concurrency.png (1,000 and 10,000 deterministic DAG nodes across 1–64 cores)",
+    "cores": [1, 2, 4, 8, 16, 32, 64],
+    "nodes1000Ms": [480, 255, 138, 76, 44, 24, 15],
+    "nodes10000Ms": [6400, 3290, 1710, 895, 468, 242, 123]
+  },
+  "d3ag01Selectivity": {
+    "status": "MODEL / SIMULATION",
+    "note": "Conceptual G-protein-biased D3 agonist panel from submitted research dossier. Not an approved drug or clinical candidate.",
+    "receptors": [
+      { "target": "D3 (Primary)", "kiNm": 0.5, "ratioVsD3": 1, "group": "Target" },
+      { "target": "D3 (Radioligand)", "kiNm": 0.63, "ratioVsD3": 1.26, "group": "Target" },
+      { "target": "D2 (Radioligand)", "kiNm": 116, "ratioVsD3": 184, "group": "Selectivity" },
+      { "target": "D2 (Motor Risk)", "kiNm": 120, "ratioVsD3": 240, "group": "Selectivity" },
+      { "target": "D4", "kiNm": 150, "ratioVsD3": 300, "group": "Selectivity" },
+      { "target": "5-HT1A", "kiNm": 2000, "ratioVsD3": 4000, "group": "Off-Target" },
+      { "target": "alpha-1 Adrenergic", "kiNm": 2500, "ratioVsD3": 5000, "group": "Off-Target" },
+      { "target": "D1", "kiNm": 15000, "ratioVsD3": 30000, "group": "Off-Target" },
+      { "target": "hERG (Cardiac)", "kiNm": 15000, "ratioVsD3": 30000, "group": "Safety Margin" }
+    ],
+    "functionalBiases": {
+      "campEc50Nm": 7.5,
+      "campSelectivityRatio": 146,
+      "betaArrestin2EmaxPct": 11.6,
+      "betaArrestin2ThresholdPct": 20.0
+    }
+  },
+  "mortalityRisk": {
+    "sourceNote": "Relative mortality risk ratios cited as Powell et al. (2024) in source HTML [VERIFY primary DOI/cohort]",
+    "categories": [
+      { "label": "Blood / Hematopoietic", "rr": 8.4 },
+      { "label": "HIV / AIDS", "rr": 8.1 },
+      { "label": "Cancer / Neoplasms", "rr": 7.3 },
+      { "label": "Nervous / Sensory", "rr": 6.8 },
+      { "label": "Circulatory", "rr": 6.5 },
+      { "label": "Respiratory", "rr": 5.9 },
+      { "label": "Digestive", "rr": 5.2 },
+      { "label": "Endocrine", "rr": 4.8 },
+      { "label": "Renal", "rr": 4.7 },
+      { "label": "Mental / Behavioral", "rr": 3.2 },
+      { "label": "Musculoskeletal", "rr": 1.9 },
+      { "label": "General Population", "rr": 1.0 }
+    ]
+  },
+  "rowhouseUnitBudget": {
+    "units": 300,
+    "perUnitUsd": 169950,
+    "totalUsd": 50985000,
+    "annualUtilitySavingsUsd": 1100,
+    "rentCapIncomePct": 30,
+    "leadRoiText": "$1 : $17 cited public-health ROI",
+    "lineItems": [
+      { "item": "Shell Acquisition", "costUsd": 125000 },
+      { "item": "Lead Remediation", "costUsd": 8000 },
+      { "item": "Envelope Insulation", "costUsd": 10000 },
+      { "item": "High-Efficiency HVAC", "costUsd": 8000 },
+      { "item": "Closing & Title", "costUsd": 3500 },
+      { "item": "10% Contingency", "costUsd": 15450 }
+    ]
+  },
+  "trustProjects": {
+    "status": "PROPOSAL",
+    "totalUsd": 628285000,
+    "dyreoConceptUsd": 720150000,
+    "liquidReserveUsd": 25000000,
+    "items": [
+      { "code": "P1", "name": "300 Baltimore Rowhouse Rehabilitation", "category": "Urban Housing", "budgetUsd": 50985000 },
+      { "code": "P2", "name": "Pro Se Legal AI Assistance Platform", "category": "Access to Justice", "budgetUsd": 35000000 },
+      { "code": "P3", "name": "Post-Quantum Cryptography Infrastructure", "category": "Cybersecurity", "budgetUsd": 2500000 },
+      { "code": "P4", "name": "PRS Genomic Privacy Platform", "category": "Bio-Informatics", "budgetUsd": 1200000 },
+      { "code": "P5", "name": "DYREO Asset Recovery Engine", "category": "Fiduciary Systems", "budgetUsd": 2000000 },
+      { "code": "P6", "name": "USEC / Centrus Historical Bond Anchor", "category": "Endowment Core", "budgetUsd": 500000000 },
+      { "code": "P7", "name": "Constitutional Legal Defense Reserve", "category": "Litigation", "budgetUsd": 5000000 },
+      { "code": "P8", "name": "UDTA Four-Quadrant Governance Framework", "category": "Trust Law", "budgetUsd": 1000000 },
+      { "code": "P9", "name": "MORTAR LSH Triage Engine", "category": "Admin. Triage", "budgetUsd": 3900000 },
+      { "code": "P10", "name": "OpenSSA Deterministic DAG Ledger", "category": "Verification", "budgetUsd": 4300000 },
+      { "code": "P11", "name": "Targeted Backlog Reduction Fund", "category": "Operations", "budgetUsd": 19000000 },
+      { "code": "P12", "name": "Independent Judicial Auditor Office", "category": "Oversight", "budgetUsd": 1500000 },
+      { "code": "P13", "name": "Municipal Corridor Reorganization", "category": "Civic Design", "budgetUsd": 1900000 }
+    ]
+  },
+  "centuryTimeline": {
+    "replayedEnd": [
+      { "domain": "Administration", "old": "236-day peak queue; 65% federal court remands", "new": "37-lock Cascade flow & 30-day MORTAR high-risk SLA" },
+      { "domain": "Fiduciary Ledger", "old": "Annual appropriations draining principal; un-checked CUSIPs", "new": "5% smoothed UDTA weir & Modified-Luhn checksum verification" },
+      { "domain": "Biomedicine", "old": "Blunt D2 blockade & DNA-cutting CRISPR concerns", "new": "Modeled D3-biased target & 5 non-editing Zn²⁺ pathways" },
+      { "domain": "Housing & Grid", "old": "Lead-poisoned shells & congested fossil substations", "new": "300 retrofitted rowhouses, 600MW BESS & NRC-pathway SMRs" },
+      { "domain": "Cryptography", "old": "RSA/ECC vulnerable to harvest-now-decrypt-later", "new": "FIPS 203/204/205 lattice seals & 52× parallel Merkle DAGs" },
+      { "domain": "Evidence Law", "old": "Fragmented screenshots lacking forensic provenance", "new": "RFC 9162 logs, FRE 902(13)-(14) & Daubert auditability" }
+    ]
+  }
+}

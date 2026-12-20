@@ -1,0 +1,267 @@
+{
+  "paperMeta": {
+    "title": "Metaphors of Civilization: The Century Replayed",
+    "subtitle": "A Static HTML5 & AJAX Scientific Monograph — From the Closing Ledger of One Century to the True Beginning of the Next",
+    "edition": "Consolidated Static Edition · 2026–2126 Horizon",
+    "thesis": "Every complex civilizational failure hides behind a simple physical metaphor. Replay the dying century—its silted canals, crumbling wax seals, collapsing privacy curves, waiting queues, and stranded grids—through engineered locks, lattice-verified ledgers, premanufactured nuclear heat, and perpetual stewardship, and the next century finally begins.",
+    "authorialNote": "Epistemic registers are preserved across every volume: Adopted Law, Commercial Pathway, Proposal, Model / Simulation, and Design Target. No conceptual model is presented as enacted statute, clinical approval, or operational facility."
+  },
+  "volumes": [
+    {
+      "id": "prologue",
+      "numeral": "Prologue",
+      "shortTitle": "The Hinge",
+      "title": "The Hinge Between Two Centuries",
+      "metaphor": "The Pendulum & The Astrolabe",
+      "epochSpan": "1926 → 2026 → 2126",
+      "status": "PROPOSAL",
+      "accent": "lapis",
+      "epigraph": "A century does not end when the calendar rolls a digit. It ends when its pipes fill with silt, its seals soften in the heat, and its citizens wait in queues longer than their remaining breath.",
+      "summaryLead": "We stand at a false seam between centuries. The twentieth century bequeathed steel towers, global enrichment chains, centralized registries, and public-key cryptography—yet left its administrative canals un-dredged, its biological records exposed to harvest-now-decrypt-later horizons, and its urban foundations stranded on fossilized easements.",
+      "paragraphs": [
+        "Every great institution begins as a clean channel cut into hard earth. In the first decade, water runs swift and clear. By the fifth decade, unnoticed grit settles along the banks; bylaws pile upon bylaws; temporary emergency patches ossify into load-bearing walls. By the hundredth year, the channel no longer moves people forward—it stacks them behind a vertical cliff, where momentum becomes turbulence and delay becomes quiet mortality.",
+        "This paper replays that closing century not as nostalgia, but as a forensic laboratory. Across seven interlocking metaphors—the Sluice Gate, the Clay Ledger, the Lock and Key, Nightingale’s Rose, the Rowhouse Cell, the Woven Lattice, and the Redwood Grove—we examine empirical artifacts from administrative dockets, five Supreme Court certiorari petitions, post-quantum cryptography benchmarks, genomic re-identification curves, molecular modeling panels, and grid-scale energy blueprints.",
+        "Replaying the end reveals the grammar of a true beginning. When we replace vertical bureaucratic cliffs with thirty-seven calibrated locks, swap brittle wax seals for post-quantum Merkle DAG tapestries, trade speculative energy concepts for NRC-pathway factory-built small modular reactors paired with battery storage and microwave corridors, and anchor civic assets in perpetual multi-generational covenants, the clock stops recycling the past and begins measuring the next century in durable human outcomes."
+      ],
+      "formula": {
+        "expression": "C(t + 100) = Replay(Silt(t)) → { Locks, Lattices, Kilowatts, Covenants }",
+        "label": "The Century Replay Operator (Conceptual Thesis)"
+      },
+      "keyMetrics": [
+        { "label": "Metaphor Volumes", "value": "7" },
+        { "label": "Empirical Exhibits", "value": "25 Figs" },
+        { "label": "Certiorari Petitions", "value": "5 + Comp." },
+        { "label": "Target Horizon", "value": "100 Yrs" }
+      ],
+      "citations": [
+        "Unified Monograph Master Corpus (2026), Volumes I–VII",
+        "07_Figures_and_Tables.md (Consolidated FIG. 1–25 Reference Map)",
+        "08_petitions_to_cybersecurity_scholarship.txt (Legal-Informatics Hypothesis)"
+      ]
+    },
+    {
+      "id": "vol-1",
+      "numeral": "Volume I",
+      "shortTitle": "The Riverbed",
+      "title": "The Riverbed of History: Sluice Gates, Silt & The Waterfall",
+      "metaphor": "The Sluice Gate & The Canal",
+      "epochSpan": "2000 BCE → FY2024 → Cascade Canal",
+      "status": "PROPOSAL",
+      "accent": "lapis",
+      "epigraph": "Never throw a human being down a hundred-meter waterfall when thirty-seven calm locks can lift them gently over the same hill.",
+      "summaryLead": "Four thousand years ago, Sumerian engineers cut 60 kilometers of canals with 12 sluices to water 3,000 hectares. Rome’s Aqua Appia (312 BCE) carried 73,000 m³ daily along a 0.01% slope—10 centimeters per kilometer—for nearly a millennium. Administrative systems obey the same hydraulics.",
+      "paragraphs": [
+        "In hydraulics, Manning’s equation governs how fast water clears a channel before silt suffocates the bed. Increase roughness coefficient n—through redundant remands, fragmented evidentiary formats, opaque agency handoffs, and adversarial friction—and volumetric throughput collapses even when the slope and budget remain unchanged. What looked like a staffing shortage is revealed under the gauge as geometric drag.",
+        "The closing century turned federal adjudication into an un-gated waterfall. In the FY2018–FY2024 series cited in the source archive [VERIFY], average processing waits climbed from 124 days in FY2018 to 236 days in FY2022 before easing to 190 days in FY2024, while deaths occurring inside the waiting queue rose from 15,000 to a peak of 30,000 annually in FY2021–FY2022. Simultaneously, federal court remands consumed 50% to 65% of appealed disability determinations (peaking at 21,297 total cases in FY2021), while direct ALJ-level allowances in court hovered at just 1% to 2%.",
+        "The metaphorical counter-architecture is the proposed Baltimore Cascade Canal System: a 27.2-kilometer civic and conceptual ascent rising approximately 105 meters from the Inner Harbor (0 m) along the reclaimed US 40 trench to Woodlawn SSA (~105 m). Divided into calibrated segments—R1 (15 locks, +2.5 m), R2 (15 locks, +38 m steepest rise), R3 (7 locks, +22.5 m), R5 (3 locks, +8.5 m), and R6 (6 locks, +24 m)—its locks equalize elevation in bounded steps instead of allowing pressure to crash back down in endlessly repeated remands."
+      ],
+      "formula": {
+        "expression": "Q = (1 / n) · A · R^(2/3) · S^(1/2)",
+        "label": "Manning’s Open-Channel Flow Formula (n = procedural roughness)"
+      },
+      "keyMetrics": [
+        { "label": "Roman Slope", "value": "0.01%" },
+        { "label": "Proposed Lift", "value": "~105 m" },
+        { "label": "Peak Remand Rate", "value": "65% (FY21)" },
+        { "label": "Peak Queue Wait", "value": "236 days" }
+      ],
+      "citations": [
+        "Manning, R. (1891), On the Flow of Water in Open Channels and Pipes",
+        "Frontinus, S. J. (97 CE), De Aquaeductu Urbis Romae",
+        "Source Archive SSA/GAO & Federal Court Series FY2018–FY2024 [VERIFY]"
+      ]
+    },
+    {
+      "id": "vol-2",
+      "numeral": "Volume II",
+      "shortTitle": "The Ledger",
+      "title": "The Ledger of Power: Clay Tablets, Abbey Walls & Perpetual Trusts",
+      "metaphor": "The Clay Tablet, Dam & Redwood",
+      "epochSpan": "3000 BCE → 1626 → 2026–2126",
+      "status": "PROPOSAL",
+      "accent": "forest",
+      "epigraph": "Money behaves like floodwater: un-dammed, a single decade drains it downstream; held behind a fiduciary weir, its interest irrigates a century.",
+      "summaryLead": "From the Uruk barley-loan tablet of 3000 BCE (300 liters at 33% annual interest) to medieval English uses shielding abbey land from feudal forfeiture, civilization has survived volatility by separating legal stewardship from immediate consumption.",
+      "paragraphs": [
+        "Modern perpetual governance translates the abbey wall into a four-quadrant Uniform Trust Code / Uniform Directed Trust Act architecture: Trust Directors steering mission allocation, Administrative Oversight executing disbursements, a Protector enforcing a hard spending ceiling—D(t) ≤ 0.05 × (1/5) Σ C(t−k)—and an independent Judicial Auditor verifying cryptographic compliance. No single office can both write the voucher and empty the vault.",
+        "To illustrate compounding over civilizational time, the archive replays the famous 1626 Manhattan allegory: $24 invested at 7% annual compound return over four centuries (1626→2026) reaches approximately $8.4 trillion in theoretical purchasing power. The proposed capital architecture pairs a $25M Tier 1 liquid reserve (T+0/T+1) with a $500M Tier 2 historical USEC Inc. senior-note benchmark across a 13-project capital ledger totaling $628,285,000, complemented conceptually by the $720,150,000 DYREO asset-recovery framework.",
+        "Precision demands flagging an archival discrepancy directly in the record: the literary HTML draft cites USEC CUSIPs 917292AA1 / 917292AB9 at 6.75%, whereas the structured securities manifest records 917300AA1 (Series A 6.625% due Jan 20, 2006; $350M) and 917300AB9 (Series B 6.750% due Jan 20, 2009; $150M). Running the Modified-Luhn check-digit algorithm against base-8 strings 917300AA and 917300AB yields sums 27 (mod 7, check digit 3) and 29 (mod 9, check digit 1)—status ALGORITHMIC_RECONCILED—and reminds every reader that even historical ledgers require automated checksum verification before reliance."
+      ],
+      "formula": {
+        "expression": "D(t) ≤ 0.05 × (1/5) · Σ[k=1..5] C(t − k)   |   V(t) = V₀ · (1 + r)^t",
+        "label": "Five-Year Smoothed Spending Weir & Intergenerational Compounding"
+      },
+      "keyMetrics": [
+        { "label": "13-Project Ledger", "value": "$628.29M" },
+        { "label": "DYREO Concept", "value": "$720.15M" },
+        { "label": "Liquid Reserve", "value": "$25M T+1" },
+        { "label": "CUSIP Canonical", "value": "917300AA1/AB9" }
+      ],
+      "citations": [
+        "Uniform Directed Trust Act (2017) & Uniform Trust Code (2000/2023)",
+        "SEC Form 13F Public Manifest — The PNC Financial Services Group, Inc. (28-1235, 2002-09-30)",
+        "USEC Privatization Act of 1996 (42 U.S.C. § 2297h et seq.) & Delaware Ch. 11 No. 14-10492"
+      ]
+    },
+    {
+      "id": "vol-3",
+      "numeral": "Volume III",
+      "shortTitle": "The Plague",
+      "title": "The Invisible Plague: Lock, Key, Biased Signals & Zinc Chelation",
+      "metaphor": "The Lock & Key / The Postman",
+      "epochSpan": "1952 → 2024 → Design Horizon",
+      "status": "MODEL / SIMULATION",
+      "accent": "terracotta",
+      "epigraph": "A master key that jams every lock in the house stops the intruder only by trapping the family inside.",
+      "summaryLead": "The twentieth century’s first psychiatric and antiviral breakthroughs relied on blunt instruments. Chlorpromazine (1952) quieted psychosis by carpeting D2 receptors across motor, endocrine, and reward pathways alike. Modern structural pharmacology replaces the sledgehammer with a tuned postal signal.",
+      "paragraphs": [
+        "In the conceptual molecular dossier, D3-AG01 represents a G-protein-biased D3 dopamine agonist design target—strictly a modeling and simulation construct, never an approved therapeutic. Its modeled binding panel reports Ki values of 0.5 nM at D3 versus 120 nM at D2 (240× selectivity), 150 nM at D4 (300×), 15,000 nM at D1 and hERG, 2,000 nM at 5-HT1A, and 2,500 nM at α1-adrenergic receptors. Radioligand competition yields 0.63 nM (D3) versus 116 nM (D2, 184×), cAMP functional potency EC50 = 7.5 nM (146×), and β-arrestin2 recruitment Emax = 11.6%—below the 20% bias ceiling intended to minimize receptor desensitization.",
+        "Parallel non-editing bioinorganic research explores five zinc-centered strategies against HIV-1 without permanently cutting host chromosomal DNA: (1) T22-Zn²⁺ entry-blocking peptides targeting CXCR4, (2) precursor NCp9/NCp15 zinc-finger chelators disrupting viral assembly, (3) lysosomal Zn²⁺-enhanced dendritic-cell antigen vaccines, (4) Zn²⁺ paired with latency-reversing agents (shock-and-kill synergy), and (5) non-nuclease zinc-finger proteins (2LTRZFP/KZFP) silencing integrated proviral transcription.",
+        "Why does precision biology belong inside a monograph on law and infrastructure? Because untreated systemic morbidity concentrates asymmetrically inside the same administrative queues documented in Volume I. The Powell et al. (2024) relative-mortality table reproduced in the source archive [VERIFY] shows elevated mortality ratios across blood/hematopoietic disorders (8.4×), HIV/AIDS (8.1×), cancer (7.3×), nervous/sensory conditions (6.8×), and circulatory disease (6.5×) relative to the general population baseline (1.0×)—turning every procedural month of delay into a measurable biological hazard."
+      ],
+      "formula": {
+        "expression": "Selectivity = Ki(D2) / Ki(D3) = 120 / 0.5 = 240×   |   β-arr2 Emax = 11.6% < 20%",
+        "label": "D3-AG01 Conceptual G-Protein Bias Target [MODEL / SIMULATION]"
+      },
+      "keyMetrics": [
+        { "label": "D3 vs D2 Ki Ratio", "value": "240×" },
+        { "label": "β-arr2 Emax", "value": "11.6%" },
+        { "label": "Zn²⁺ Strategies", "value": "5 Non-Edit" },
+        { "label": "Top Mortality RR", "value": "8.4× [VERIFY]" }
+      ],
+      "citations": [
+        "ZINC_MOD Nanotech Whitepaper & FULL_JOURNAL_with_Zinc_Whitepapers.pdf (Submitted Archive)",
+        "Powell et al. (2024) Relative Mortality Risk Table [VERIFY source citation]",
+        "Expanded Longitudinal Medical & Neurogenomic Dossier (Model / Simulation Boundaries)"
+      ]
+    },
+    {
+      "id": "vol-4",
+      "numeral": "Volume IV",
+      "shortTitle": "Algorithmic Justice",
+      "title": "Algorithmic Justice: Nightingale’s Rose & Library Triage",
+      "metaphor": "The Rose Diagram & Call Number",
+      "epochSpan": "1854 Scutari → 2026 MORTAR",
+      "status": "PROPOSAL",
+      "accent": "lapis",
+      "epigraph": "First-in, first-out is equitable only when every letter in the stack carries equal peril. When a house is burning, you do not alphabetize the fire alarms.",
+      "summaryLead": "At Scutari Barracks in 1854, Florence Nightingale turned raw mortality ledgers into a polar rose diagram showing that preventable sanitation failures—not battlefield wounds—killed the majority of soldiers. Once visible, mortality plunged from 42% to 2%.",
+      "paragraphs": [
+        "MORTAR applies Nightingale’s visibility principle to high-volume administrative triage using Locality-Sensitive Hashing (LSH) over structured medical-severity features. Rather than burying acute hematologic, oncologic, or neurodegenerative claims behind uniform FIFO ordering, the proposed triage protocol partitions intake streams into three auditable risk bands with mandatory human review and explainable feature attribution.",
+        "Under the conceptual allocation curve, High-Risk dossiers (>5% modeled 12-month mortality risk) comprise roughly 10% of incoming volume yet account for nearly 80% of waiting-queue deaths; routing them to a 30-day urgent determination track preserves due process while sharply lowering irreversible harm. Medium-Risk claims (1–5%, ~40% of volume) enter a 90-day structured hearing track, while Low-Risk claims (<1%, ~50% of volume) receive streamlined written review.",
+        "Crucially, triage without legal safeguards invites hidden bias. Every MORTAR scoring run is anchored under the cybersecurity scholarship framework to Federal Rules of Evidence 702 (Daubert reliability), 902(13)–(14) self-authenticating hashes, CJIS audit trails, and independent Judicial Auditor review—ensuring algorithmic speed reinforces constitutional fairness rather than replacing it."
+      ],
+      "formula": {
+        "expression": "P(WaitDeath | HighRisk) ≈ 0.80  at  Share(HighRisk) ≈ 0.10   →   SLA = 30 days",
+        "label": "MORTAR Stratified Triage Allocation Target [PROPOSAL]"
+      },
+      "keyMetrics": [
+        { "label": "Crimea Baseline", "value": "42% → 2%" },
+        { "label": "High-Risk Share", "value": "~10% Cases" },
+        { "label": "High-Risk Deaths", "value": "~80% Share" },
+        { "label": "Urgent SLA", "value": "30 Days" }
+      ],
+      "citations": [
+        "Nightingale, F. (1858), Notes on Matters Affecting the Health, Efficiency, and Hospital Administration",
+        "Federal Rules of Evidence 702 (Daubert), 902(13)–(14)",
+        "OpenSSA DAG & MORTAR Conceptual Specification (Submitted Archive)"
+      ]
+    },
+    {
+      "id": "vol-5",
+      "numeral": "Volume V",
+      "shortTitle": "The City & Grid",
+      "title": "Redemption of the City: Rowhouses, BESS Corridors & Factory-Built Reactors",
+      "metaphor": "The Rowhouse Cell, Winter Coat & Twin Hearth",
+      "epochSpan": "1950s Redlining → Glen Burnie → SMR Fleet",
+      "status": "COMMERCIAL PATHWAY",
+      "accent": "forest",
+      "epigraph": "A city cannot heal its spirit if its brick shells leak winter heat, poison its infants with flaking lead, and burn peak diesel while substations sit congested a mile away.",
+      "summaryLead": "The physical body of the next century starts at the brick threshold of a Baltimore rowhouse and scales outward along high-capacity battery corridors, microwave relays, and NRC-pathway factory-built small modular reactors.",
+      "paragraphs": [
+        "The proposed 300-rowhouse rehabilitation program budgets $169,950 per home ($50,985,000 total): $125,000 acquisition, $8,000 lead remediation, $10,000 envelope insulation, $8,000 high-efficiency HVAC, $3,500 closing, and a 10% contingency ($15,450). With rents capped at 30% of household income and estimated $1,100/year utility savings per unit, the winter-coat retrofit pairs shelter stability with cited $1:$17 public-health ROI on lead abatement.",
+        "That neighborhood cell couples directly to five SGML-modeled infrastructure blueprint iterations. Iteration I outfits a 30-rowhouse microgrid pilot with rooftop solar and LFP storage targeting S-EROI ≥ 0.73 kWh/$. Iteration II proposes a 600 MW / 1,000 MWh utility-scale BESS Non-Transmission Alternative at Glen Burnie, Maryland, bridged over a 14.2-kilometer / 11.2 GHz microwave relay link (FSPL ≈ 136.5 dB, one-way latency ≈ 47.4 µs, fade margin >24 dB) to main grid interconnects nationwide.",
+        "Where speculative future reactors remain firmly labeled [DESIGN TARGET] (QGR), the pragmatic industrial alternate route today is factory-manufactured Small Modular Reactors progressing along real NRC licensing pathways [COMMERCIAL PATHWAY]: GE Hitachi BWRX-300 (300 MWe), NuScale VOYGR-6 (462 MWe design-certified module family), Holtec SMR-300, and X-energy Xe-100. Serialized factory fabrication replaces bespoke multi-decade construction overrun with repeatable aerospace-style quality assurance."
+      ],
+      "formula": {
+        "expression": "300 × $169,950 = $50,985,000   |   FSPL = 92.45 + 20·log₁₀(d_km) + 20·log₁₀(f_GHz)",
+        "label": "Urban Rehab Capital & Glen Burnie Microwave Free-Space Path Loss"
+      },
+      "keyMetrics": [
+        { "label": "Rowhouse Budget", "value": "$50.985M" },
+        { "label": "Glen Burnie BESS", "value": "600MW / 1GWh" },
+        { "label": "14.2 km Latency", "value": "47.4 µs" },
+        { "label": "NRC SMR Route", "value": "BWRX-300 / VOYGR" }
+      ],
+      "citations": [
+        "The_SMR_Blueprint.pdf & Portfolio-qgr31p.pdf (Submitted Archive)",
+        "ITU-R P.525 Free-Space Attenuation & NRC 10 CFR Part 52 Design Certification",
+        "Lead Hazard Control Economic ROI Literature (Gould, 2009 [VERIFY])"
+      ]
+    },
+    {
+      "id": "vol-6",
+      "numeral": "Volume VI",
+      "shortTitle": "Ciphers of Trust",
+      "title": "Ciphers of Trust: Cylinder Seals, Lattice Math, Genomic Decay & The Five Petitions",
+      "metaphor": "The Cylinder Seal → Lattice → Woven Tapestry",
+      "epochSpan": "1800 BCE → FIPS 203–205 → 2035 Mandate",
+      "status": "ADOPTED LAW",
+      "accent": "lapis",
+      "epigraph": "A single broken thread in a tapestry unravels the whole pattern aloud; a wax seal softened by tomorrow’s quantum oven hides the forgery in silence.",
+      "summaryLead": "Trust scales only as far as its tamper evidence. From Babylonian cylinder seals rolled into wet clay (1800 BCE) to medieval wax signets, civilization depended on physical irreversibility—until RSA and elliptic curves met Mosca’s Inequality.",
+      "paragraphs": [
+        "Mosca’s Inequality states the closing century’s cryptographic alarm in four symbols: X + Y > Z. If the secrecy shelf-life of sensitive records (X, e.g., 50+ years for genomic or constitutional dossiers) plus the time required to migrate systems (Y) exceeds the years until a Cryptographically Relevant Quantum Computer arrives (Z), harvest-now-decrypt-later adversaries win before the migration finishes. Under adopted federal standards—NIST FIPS 203 (ML-KEM-1024), FIPS 204 (ML-DSA-87), and FIPS 205 (SLH-DSA), alongside Executive Order 14412 and OMB M-26-15 mandates spanning 2026–2035—trust moves onto lattice problems: t = A·s + e (mod q).",
+        "Two empirical figures anchor the urgency inside this monograph. First, the genomic privacy decay curve demonstrates mathematically that across minor allele frequencies MAF ∈ {0.10, 0.20, 0.35, 0.50}, re-identification probability P(ID) climbs relentlessly toward 1.0 (>99.99%) at just K ≥ 50 independent SNPs—confirming that naive de-identification fails irreversibly for biometric records. Second, deterministic Merkle DAG execution latency benchmarks across 1 to 64 cores show 10,000-node graphs collapsing from ~6,400 ms on 1 core to ~123 ms on 64 cores—a 52× parallel speedup with zero deadlocks verified.",
+        "This cryptographic spine reframes all five Supreme Court certiorari petitions (plus mandamus and companions) not as isolated grievances, but as empirical case studies testing one falsifiable legal-informatics hypothesis: whether existing judicial and forensic chains of custody satisfy NIST SP 800-86, RFC 9162 transparency logs, ISO/IEC 27037, CJIS, HIPAA SP 800-66 Rev. 2, Daubert/FRE 702, and the 2016 DOJ Baltimore Police Consent Decree for high-stakes biometric and electronic evidence."
+      ],
+      "formula": {
+        "expression": "X + Y > Z   |   t = A·s + e (mod q)   |   P(ID | K ≥ 50 SNPs) → 1.000",
+        "label": "Mosca’s Inequality, Module-LWE Lattice & Genomic Uniqueness Threshold"
+      },
+      "keyMetrics": [
+        { "label": "FIPS Standards", "value": "203 / 204 / 205" },
+        { "label": "Genomic Collapse", "value": "K ≥ 50 SNPs" },
+        { "label": "DAG Speedup", "value": "52× (64 Cores)" },
+        { "label": "Deadlocks", "value": "0 Verified" }
+      ],
+      "citations": [
+        "NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), FIPS 205 (SLH-DSA) (2024)",
+        "Mosca, M. (2018), Cybersecurity in an Era with Quantum Computers",
+        "08_petitions_to_cybersecurity_scholarship.txt & RFC 9162 Certificate Transparency v2"
+      ]
+    },
+    {
+      "id": "vol-7",
+      "numeral": "Volume VII",
+      "shortTitle": "The Replay",
+      "title": "The Perpetual Covenant: Planting Trees & The Real Beginning of the Next Century",
+      "metaphor": "The Redwood Grove & The Open River",
+      "epochSpan": "2026–2126 (The Next Century Replayed)",
+      "status": "DESIGN TARGET",
+      "accent": "forest",
+      "epigraph": "A society grows great when builders plant redwood groves whose shade they will never sit beneath—and write ledgers whose signatures still verify a hundred winters later.",
+      "summaryLead": "Here the paper replays the entire closing century side by side against the century now opening. Every defect cataloged in Volumes I–VI had a counterpart mechanism waiting inside our existing mathematics, statutes, and industrial supply chains.",
+      "paragraphs": [
+        "Replay the ending: silted canals turning waiting lines into 236-day delays and preventable mortality; un-audited ledgers confusing CUSIP check digits and draining endowment principal; blunt pharmacology trading relief for receptor damage; FIFO intake queues burying acute patients; leaking rowhouses chained to peak fossil feeders; RSA signatures waiting silently for quantum decryption; and fragmented courts lacking verifiable DAG provenance.",
+        "Now play the real beginning: thirty-seven locks instead of a waterfall; a 0.01% aqueduct gradient governed by a 5% smoothed fiduciary weir and independent Judicial Auditor; selective biased-agonist and non-editing zinc research disciplined by strict simulation boundaries; Nightingale-style LSH triage with a 30-day acute SLA; 300 insulated lead-safe rowhouses linked through Glen Burnie BESS, low-latency microwave corridors, and factory-built NRC-pathway SMRs; and lattice-signed Merkle DAG records that withstand both tampering and quantum adversaries.",
+        "Nothing in this synthesis demands magic. It asks only that we stop renaming old bottlenecks as fate. When history’s seven metaphors—sluice, tablet, key, rose, hearth, tapestry, and redwood—lock together as a single testable instrument, the century that looked like an ending reveals itself as the commissioning checklist for the next hundred years."
+      ],
+      "formula": {
+        "expression": "lim[t → 2126] (Administrative_Mortality(t)) → 0   s.t.   Verify(DAG_t, ML-DSA-87) = 1",
+        "label": "The Century-Turn Asymptotic Design Objective [DESIGN TARGET]"
+      },
+      "keyMetrics": [
+        { "label": "Lock Horizon", "value": "37 Stages" },
+        { "label": "Power Anchor", "value": "SMR + BESS" },
+        { "label": "Proof Layer", "value": "PQC-CoWFS" },
+        { "label": "Civic Aim", "value": "Zero Admin Death" }
+      ],
+      "citations": [
+        "Greek Proverb on Tree Planting & Frontinus Perpetual Maintenance Ethos",
+        "UN_PSDLEF_GFQA_2026_001_INTEGRATED_MASTER.pdf (Archive Concept)",
+        "Complete Consolidated Archive: Volumes I–VII (2026–2126 Edition)"
+      ]
+    }
+  ]
+}

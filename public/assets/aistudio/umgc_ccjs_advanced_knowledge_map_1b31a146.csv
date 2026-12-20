@@ -1,0 +1,41 @@
+course_code,course_title,degree_category,course_level,credits,pathway,prerequisites,portfolio_artifact,knowledge_node_id,knowledge_concepts,status
+CMIT 202,Fundamentals of Computer Troubleshooting,Major/Open Elective,Lower (100-200),3,CompTIA Articulation,None,CompTIA A+,K-NET-HW,"Hardware diagnostics, OS internals, endpoint troubleshooting",Ready to Post
+CMIT 265,Fundamentals of Networking,Major/Open Elective,Lower (100-200),3,CompTIA Articulation,None,CompTIA Network+,K-NET-TOP,"TCP/IP, routing, USB-C CDC/MSC, BLE telemetry",Ready to Post
+CMIT 320,Network Security,Major/Open Elective,Upper (300-499),3,CompTIA Articulation,CMIT 265,CompTIA Security+,K-PQC-ZT,"Zero-trust perimeter, ML-KEM/Kyber, threat mitigation",Ready to Post
+CCJS 340,Law Enforcement Administration,CCJS Major Core,Upper (300-499),3,PLA Portfolio,CCJS 100,BSBS Municipal Whitepaper,K-GOV-ZTA,"Interagency command, BPD/MSP zero-trust governance",Portfolio Ready
+CCJS 341,Criminal Investigation,CCJS Major Core,Upper (300-499),3,PLA Portfolio,CCJS 100,SET Ledger & Ch. 1 Writing Sample,K-FOR-SET,"SHA3-256 + ML-DSA-III chain of custody, Daubert/FRE 702",Portfolio Ready
+CCJS 345,Introduction to Security Management,CCJS Major Core,Upper (300-499),3,PLA Portfolio,CCJS 100,BSBS Whitepaper & CompTIA Stack,K-RSK-HNDL,"2019 Baltimore ransomware stress test, NIST SP 800-207",Portfolio Ready
+CCJS 380,Ethical Behavior in Criminal Justice,CCJS Major Core,Upper (300-499),3,PLA Portfolio,CCJS 100,UCIS Patent & Bioethics Dossier,K-ETH-4AM,"Rothstein neurogenetic privacy, 4th Amend, Mathews balancing",Portfolio Ready
+CCJS 497,Correctional Administration,CCJS Major Core,Upper (300-499),3,PLA Portfolio,"CCJS 230, 340, 341, 345, 380",Habeas & APA Filings,K-COR-APA,"28 U.S.C. 2254 custody review, 5 U.S.C. 706 oversight",Portfolio Ready (After Prereqs)
+IFSM 300,Information Systems in Organizations,Major/Open Elective,Upper (300-499),3,PLA Portfolio,None,Healthcare IT Technician,K-HLT-INF,"Clinical/biomedical informatics, EHR governance",Portfolio Ready
+STAT 200,Introduction to Statistics,General Education,Lower (100-200),3,PLA Portfolio,None,ASTA 500-Hypothesis Pipeline,K-QNT-BAY,"Bayesian priors/posteriors, surprisal, R/Python inference",Portfolio Ready
+CCJS 321,Digital Forensics in Criminal Justice,Major/Open Elective,Upper (300-499),3,PLA Portfolio,CMIT 202,Rust HSPA Prototype,K-FOR-PQC,"Memory-safe Rust emulator, cryptographic provenance",Portfolio Ready
+WRTG 391,Advanced Research Writing,General Education,Upper (300-499),3,PLA Portfolio,WRTG 111/112,Consolidated SCOTUS Submission,K-JUR-SYN,"193-pp. appellate synthesis, Bluebook, doctrinal critique",Portfolio Ready
+ECON 201,Principles of Macroeconomics / Health Econ,General Education,Lower (100-200),3,PLA Portfolio,None,Hedonic Damage & QALY Model,K-ECON-QALY,"Actuarial projections, SSA supplement, cost-utility",Portfolio Ready
+CCJS 100,Introduction to Criminal Justice,CCJS Major Core,Lower (100-200),3,UMGC Residency,None,Federal/State Docket Filings,K-SYS-INST,"Police, courts, corrections institutional topology",Planned Resident
+CCJS 230,Criminal Law in Action,CCJS Major Core,Lower (100-200),3,UMGC Residency,CCJS 100,42 U.S.C. 1983 & 2254 Pleadings,K-JUR-DOC,"Substantive criminal law, statutory remedies, procedure",Planned Resident
+CCJS 350,Juvenile Delinquency,CCJS Major Core,Upper (300-499),3,UMGC Residency,CCJS 100,PLA Outcome 1.2 Mapping,K-SOC-STR,"Strain, social-control, and labeling theories",Planned Resident
+CCJS 360,Victimology,CCJS Major Core,Upper (300-499),3,UMGC Residency,CCJS 100,McLaughlin v. SSA & Harmoni-X,K-JUS-VIC,"Disability vulnerability, procedural justice, equity",Planned Resident
+CCJS 352,Drugs and Crime,CCJS Major Core,Upper (300-499),3,UMGC Residency,CCJS 100,SAR & Pharmacogenomics Notes,K-BIO-POL,"Substance policy, receptor pharmacology, enforcement",Planned Resident
+CCJS 495,Criminal Justice Capstone,CCJS Major Core,Upper (300-499),3,UMGC Residency,"CCJS 230, 340, 341, 345, 380",BSBS + SET + Daubert Synthesis,K-CAP-INT,Final-15-credit capstone integrating justice & PQC,Planned Resident (Final Term)
+EXCL 301,Learning Analysis and Planning,Major/Open Elective,Upper (300-499),3,UMGC Residency,WRTG 112,PLA Portfolio Dossier,K-PLA-META,Experiential competency articulation & rubric defense,Planned Resident (Term 1)
+LIBS 150,Introduction to Research,General Education,Lower (100-200),3,UMGC Residency,None,PRISMA & Citation Workflows,K-RES-LIT,"Information literacy, scholarly retrieval, verification",Planned Resident (Term 1)
+PACE 111C,Program and Career Exploration,General Education,Lower (100-200),3,UMGC Residency,None,Degree & Career Roadmap,K-GOV-PATH,Public safety career alignment & advising plan,Planned Resident (Term 1)
+CCJS 390,Cybercrime and Security,Major/Open Elective,Upper (300-499),3,UMGC Residency,CCJS 100,PhD Dissertation Concept,K-CYB-CR,"Digital threats, attribution, prosecutorial readiness",Planned Resident
+WRTG 393,Advanced Technical Writing,General Education,Upper (300-499),3,UMGC Residency,WRTG 112,HSPA & BSBS Specs,K-TEC-DOC,"Engineering specifications, audit trails, clarity",Planned Resident
+WRTG 111,Academic Writing I,General Education,Lower (100-200),3,Transfer / Additional,None,BCCC / CLEP Evaluation,K-COM-R1,Foundational rhetoric and argumentation,Pending AAR Audit
+WRTG 112,Academic Writing II,General Education,Lower (100-200),3,Transfer / Additional,WRTG 111,BCCC / CLEP Evaluation,K-COM-R2,Evidence-based academic composition,Pending AAR Audit
+MATH 105,Topics for Mathematical Literacy,General Education,Lower (100-200),3,Transfer / Additional,None,CLEP / Quantitative Credit,K-QNT-FND,Applied quantitative reasoning,Pending AAR Audit
+BIOL 103,Introduction to Biology (with Lab),General Education,Lower (100-200),3,Transfer / Additional,None,BCCC BTC 103/104/105,K-BIO-FND,Cellular/molecular foundations & lab protocols,Pending AAR Audit
+CHEM 103,General Chemistry I,General Education,Lower (100-200),3,Transfer / Additional,None,BCCC Biotech Transfer,K-CHM-FND,"Chemical equilibrium, assays, instrumentation",Pending AAR Audit
+HIST 156,History of the United States to 1865,General Education,Lower (100-200),3,Transfer / Additional,None,CLEP US History I,K-HIS-CIV,Constitutional origins and institutional history,Pending AAR Audit
+PHIL 140,Contemporary Moral Issues,General Education,Lower (100-200),3,Transfer / Additional,None,Transfer / Humanities,K-PHI-ETH,Normative ethics and public policy debates,Pending AAR Audit
+PSYC 100,Introduction to Psychology,General Education,Lower (100-200),3,Transfer / Additional,None,CLEP Psychology,K-PSY-BEH,"Cognitive, behavioral, and developmental foundations",Pending AAR Audit
+CMSC 105,Problem Solving & Algorithm Design,Major/Open Elective,Lower (100-200),3,Transfer / Additional,None,Technical Computing Credit,K-ALG-FND,"DAGs, control flow, deterministic computation",Pending AAR Audit
+LGST 200,Introduction to Law and Legal Systems,Major/Open Elective,Lower (100-200),3,Transfer / Additional,None,Legal Studies Transfer,K-JUR-SYS,"Jurisdiction, remedies, statutory hierarchy",Pending AAR Audit
+LGST 320,Criminal Law and Procedure,Major/Open Elective,Upper (300-499),3,Transfer / Additional,LGST 200,Appellate Dossier,K-JUR-PRO,Fourth/Fifth/Sixth/Fourteenth Amendment mechanics,Pending AAR Audit
+CSIA 300,Cybersecurity for Leaders and Managers,Major/Open Elective,Upper (300-499),3,Transfer / Additional,None,BSBS Leadership Addendum,K-GOV-LDR,Executive risk governance and policy alignment,Pending AAR Audit
+CSIA 360,Cybersecurity in Government Organizations,Major/Open Elective,Upper (300-499),3,Transfer / Additional,CSIA 300,BSBS Municipal Spec,K-GOV-MUN,Public-sector PQC migration and compliance,Pending AAR Audit
+BIOL 222,Principles of Genetics,Major/Open Elective,Lower (100-200),3,Transfer / Additional,BIOL 103,BCCC BIO 207 Transfer,K-BIO-GEN,"SNP variants, LD pruning, genomic evidence context",Pending AAR Audit
+GEN ED / ELEC 1,Open Elective I,Major/Open Elective,Lower (100-200),3,Transfer / Additional,None,General Elective,K-ELC-01,Supplementary interdisciplinary credit,Pending AAR Audit
+GEN ED / ELEC 2,Open Elective II (Balance),Major/Open Elective,Lower (100-200),3,Transfer / Additional,None,Balance to 120 Credits,K-ELC-02,Completes 120-credit conferral threshold,Pending AAR Audit

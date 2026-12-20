@@ -1,0 +1,294 @@
+{
+  "papers": [
+    {
+      "title": "A Cross-Layered Multi-Drone Coordination for Medical Supply Delivery during Disaster Response Management",
+      "authors": [
+        {
+          "name": "Aneesh Calyam",
+          "id": "2332031212"
+        },
+        {
+          "name": "Subrahmanya Chandra Bhamidipati",
+          "id": "2332031220"
+        },
+        {
+          "name": "Zack Murry",
+          "id": "2316063077"
+        },
+        {
+          "name": "Sharan Srinivas",
+          "id": "2361189073"
+        }
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "score": 0.9721641103537924,
+      "abstract": "Autonomous drone fleets have potential in medical supply delivery during disaster incident response. However, coordinating multiple drones in such settings introduces compounding challenges: dynamic hazards such as wind, obstacles, and intermittent connectivity, constrained energy budgets, and the need to serve patients fairly under strict deadlines and triage-based priority. We present CEDA, a Centralized Training with Decentralized Execution (CTDE) Double Deep Q-Network algorithm augmented with a QMIX-style monotonic mixing network for cooperative multi-drone medical delivery, designed to jointly optimize triage-aware routing, multi-agent coordination, and energy-efficient navigation under dynamic uncertainty. CEDA introduces a Priority-Preserving Fair Scheduling strategy, in which a structured reward function encodes triage priority weights, outcome-level fairness and priority-ordering rewards, and complementary shaping mechanisms that discourage systematic starvation. We evaluate CEDA in a simulated grid environment with five drones serving up to fifty patients, featuring dynamic hazard zones, stochastic action failures, and dynamically spawning patients across three triage levels, and in PX4 software-in-the-loop (SITL) validation using five X500 quadrotors controlled via MAVSDK. Simulation results show that CEDA delivers over 95\\% of spawned patients, reduces obstacle collisions by over 95\\% across training, and achieves a weighted triage efficiency exceeding 0.90 alongside a Jain's Fairness Index of approximately 1.0 across triage classes. CEDA preserves clinical priority ordering, with Critical patients receiving the fastest response times, while achieving low and comparable mortality across all triage classes. PX4 SITL validation further shows that the learned policy retains its triage-aware behavior under continuous simulated flight and delayed-action conditions.",
+      "corpusId": 288257302,
+      "url": "https://api.semanticscholar.org/CorpusId:288257302"
+    },
+    {
+      "title": "Triage Care of the Critically Ill and Injured During Pandemics and Disasters : CHEST Consensus Statement",
+      "authors": [
+        {
+          "name": "M. D. Christian",
+          "id": "35039066"
+        },
+        {
+          "name": "C. Sprung",
+          "id": "3530212"
+        },
+        {
+          "name": "Matt A. King",
+          "id": "34683533"
+        },
+        {
+          "name": "J. Dichter",
+          "id": "5356931"
+        },
+        {
+          "name": "Niranjan Kissoon",
+          "id": "2112574766"
+        },
+        {
+          "name": "A. Devereaux",
+          "id": "8901294"
+        },
+        {
+          "name": "C. Gomersall",
+          "id": "3623462"
+        }
+      ],
+      "year": 2014,
+      "venue": "unknown",
+      "score": 0.9538701536741702,
+      "abstract": "",
+      "corpusId": 262469688,
+      "url": "http://journal.publications.chestnet.org/pdfaccess.ashx?url=/data/journals/chest/930941/chest_146_4_suppl_e61s_ds01.pdf"
+    },
+    {
+      "title": "Simulating crisis triage: a methodological framework for evaluating ventilator allocation under crisis standards of care",
+      "authors": [
+        {
+          "name": "B. C. Walsh",
+          "id": "2254188898"
+        },
+        {
+          "name": "Jia-Nan Zhu",
+          "id": "2297761284"
+        },
+        {
+          "name": "Yang Feng",
+          "id": "2243366087"
+        },
+        {
+          "name": "Rebecca A. Betensky",
+          "id": "2304959900"
+        },
+        {
+          "name": "Deepak R. Pradhan",
+          "id": "2253806815"
+        }
+      ],
+      "year": 2026,
+      "venue": "BMC Medical Research Methodology",
+      "score": 0.9468110881639852,
+      "abstract": "Crisis Standards of Care (CSC) may require rationing of life-sustaining resources, such as mechanical ventilation, during public health emergencies. Simulation modeling offers a scalable, transparent method to evaluate triage frameworks before implementation. While ventilator triage frameworks vary in their use of exclusion criteria, comorbidity adjustments, and reassessment frequency, few have been rigorously compared using real-world data under realistic surge conditions. Robust platforms that simulate both front-end (initiation) and back-end (reassessment or reallocation) triage are critical for evaluating clinical, operational, and ethical performance. We developed a computational simulation platform using retrospective real-world data from intubated adults during the Spring 2020 COVID-19 surge across a large New York City health system. The simulated surge cohort included all patients mechanically ventilated between March 1 and June 30, 2020. A crisis cohort was defined as those patients receiving ventilation once 95% of the health system’s pre-pandemic ventilator supply was in use. Eight CSC strategies were evaluated, including policies from New York, Pennsylvania, Maryland, Canada, two academic frameworks, a lottery-based system, and first-come first-served. Strategies varied in their use of exclusion criteria, comorbidity modifiers, reassessment intervals, and prioritization for special populations. Daily ICU census and ventilator availability were used to simulate resource strain and drive triage decision-making. Patients simulated for ventilator rationing were simulated to expire. Manual abstraction of comorbidities and structured rules for imputing missing SOFA subscores were applied uniformly. The platform simulated 10,000 iterations per strategy and included 2,365 intubated patients. Final analyses will be published separately. This platform provides a scalable, reproducible framework for evaluating ventilator triage strategies under pandemic-like conditions. By integrating both initial triage and serial reassessment (front- and back-end) logic, operational constraints, and clinical trajectories, it enables detailed comparisons of survival, resource utilization, and prognostic accuracy. The simulation also supports ethical evaluation by testing the practical impact of exclusion and comorbidity-based criteria. Such models can assist governments, health systems, and public health agencies in designing triage protocols that are evidence-informed, ethically defensible, and operationally feasible. This work demonstrates how computational modeling can strengthen health system preparedness and support public trust.",
+      "corpusId": 288713855,
+      "url": "https://api.semanticscholar.org/CorpusId:288713855"
+    },
+    {
+      "title": "Deep Reinforcement Learning for Efficient and Fair Allocation of Health Care Resources",
+      "authors": [
+        {
+          "name": "Yi-Kuan Li",
+          "id": "2110468525"
+        },
+        {
+          "name": "Chengsheng Mao",
+          "id": "145449667"
+        },
+        {
+          "name": "Kai-Xuan Huang",
+          "id": "2242535459"
+        },
+        {
+          "name": "Han-Yin Wang",
+          "id": "2113290411"
+        },
+        {
+          "name": "Zheng Yu",
+          "id": "2116732431"
+        },
+        {
+          "name": "Mengdi Wang",
+          "id": "145731462"
+        },
+        {
+          "name": "Yuan Luo",
+          "id": "1683396"
+        }
+      ],
+      "year": 2023,
+      "venue": "International Joint Conference on Artificial Intelligence",
+      "score": 0.9433161773924825,
+      "abstract": "The scarcity of health care resources, such as ventilators, often leads to the unavoidable consequence of rationing, particularly during public health emergencies or in resource-constrained settings like pandemics. The absence of a universally accepted standard for resource allocation protocols results in governments relying on varying criteria and heuristic-based approaches, often yielding suboptimal and inequitable outcomes. This study addresses the societal challenge of fair and effective critical care resource allocation by leveraging deep reinforcement learning to optimize policy decisions. We propose a transformer-based deep Q-network that integrates individual patient disease progression and interaction effects among patients to enhance allocation decisions. Our method aims to improve both fairness and overall patient outcomes. Experiments using metrics such as normalized survival rates and interracial allocation rate differences demonstrate that our approach significantly reduces excess deaths and achieves more equitable resource allocation compared to severity- and comorbidity-based protocols currently in use. Our findings highlight the potential of deep reinforcement learning to address critical health care challenges.",
+      "corpusId": 262013152,
+      "url": "https://api.semanticscholar.org/CorpusId:262013152"
+    },
+    {
+      "title": "Ethics of ICU triage during COVID-19",
+      "authors": [
+        {
+          "name": "Rasita Vinay",
+          "id": "1965940403"
+        },
+        {
+          "name": "H. Baumann",
+          "id": "2056443431"
+        },
+        {
+          "name": "N. Biller-Andorno",
+          "id": "1389976160"
+        }
+      ],
+      "year": 2021,
+      "venue": "British Medical Bulletin",
+      "score": 0.9418565189294408,
+      "abstract": "Abstract Introduction The coronavirus disease 2019 pandemic has placed intensive care units (ICU) triage at the center of bioethical discussions. National and international triage guidelines emerged from professional and governmental bodies and have led to controversial discussions about which criteria—e.g. medical prognosis, age, life-expectancy or quality of life—are ethically acceptable. The paper presents the main points of agreement and disagreement in triage protocols and reviews the ethical debate surrounding them. Sources of data Published articles, news articles, book chapters, ICU triage guidelines set out by professional societies and health authorities. Areas of agreement Points of agreement in the guidelines that are widely supported by ethical arguments are (i) to avoid using a first come, first served policy or quality-adjusted life-years and (ii) to rely on medical prognosis, maximizing lives saved, justice as fairness and non-discrimination. Areas of controversy Points of disagreement in existing guidelines and the ethics literature more broadly regard the use of exclusion criteria, the role of life expectancy, the prioritization of healthcare workers and the reassessment of triage decisions. Growing points Improve outcome predictions, possibly aided by Artificial intelligence (AI); develop participatory approaches to drafting, assessing and revising triaging protocols; learn from experiences with implementation of guidelines with a view to continuously improve decision-making. Areas timely for developing research Examine the universality vs. context-dependence of triaging principles and criteria; empirically test the appropriateness of triaging guidelines, including impact on vulnerable groups and risk of discrimination; study the potential and challenges of AI for outcome and preference prediction and decision-support.",
+      "corpusId": 235255579,
+      "url": "https://api.semanticscholar.org/CorpusId:235255579"
+    },
+    {
+      "title": "Operationalization of critical care triage during a pandemic surge using protocolized communication and integrated supportive care",
+      "authors": [
+        {
+          "name": "D. Anantham",
+          "id": "5418760"
+        },
+        {
+          "name": "Crystal Chai-Lim",
+          "id": "1712130955"
+        },
+        {
+          "name": "J. Zhou",
+          "id": "1854839786"
+        },
+        {
+          "name": "G. Phua",
+          "id": "7186981"
+        }
+      ],
+      "year": 2020,
+      "venue": "Journal of Intensive Care",
+      "score": 0.9417460698441584,
+      "abstract": "Triage becomes necessary when demand for intensive care unit (ICU) resources exceeds supply. Without triage, there is a risk that patients will be admitted to the ICU in the sequence that they present, disadvantaging those who either present later or have poorer access to healthcare. Moreover, if the patients with the best prognosis are not allocated life support, there is the possibility that overall mortality will increase. Before formulating criteria, principles such as maximizing lives saved and fairness ought to have been agreed upon to guide decision-making. The triage process is subdivided into three parts, i.e., having explicit inclusion/exclusion criteria for ICU admission, prioritization of patients for allocation to available beds, and periodic reassessment of all patients already admitted to the ICU. Multi-dimensional criteria offer more holistic prognostication than only using age cutoffs. Appointed triage officers should also be enabled to make data-driven decisions. However, the process does not merely end with an allocation decision being made. Any decision has to be sensitively and transparently communicated to the patient and family. With infection control measures, there are challenges in managing communication and the psychosocial distress of dying alone. Therefore, explicit video call protocols and social services expertise will be necessary to mitigate these challenges. Besides symptom management and psychosocial management, supportive care teams play an integral role in coordination of complex cases. This scoping review found support for the three-pronged, triage-communication-supportive care approach to facilitate the smooth operationalization of the triage process in a pandemic.",
+      "corpusId": 220982186,
+      "url": "https://api.semanticscholar.org/CorpusId:220982186"
+    },
+    {
+      "title": "Dispatch Modelling Approaches in Emergency Aeromedical Services: A Systematic Literature Review",
+      "authors": [
+        {
+          "name": "M. Zeinali",
+          "id": "91886989"
+        },
+        {
+          "name": "Joshua D'Alton",
+          "id": "2460649657"
+        },
+        {
+          "name": "Soroush Veisee",
+          "id": "2460653367"
+        },
+        {
+          "name": "N. Kousheshi",
+          "id": "102952093"
+        },
+        {
+          "name": "P. Ghadimi",
+          "id": "2383029326"
+        }
+      ],
+      "year": 2026,
+      "venue": "Logistics",
+      "score": 0.9380456696657884,
+      "abstract": "Background: Emergency aeromedical services, including helicopter emergency medical service (HEMS) and medical emergency evacuation (MEDEVAC), are critical to time-sensitive care. Dispatch decisions are complex and consequential, determining whether, which, and under what conditions to deploy aeromedical resources. This study reviews modelling approaches for emergency aeromedical dispatch. Methods: Following PRISMA, studies between 2003 and 2026 (June) were screened, yielding 42 studies. Models were classified as predictive and learning-based, sequential decision, and prescriptive optimisation-based, with solution techniques, operational applications, and policy contexts analysed. Results: Markov decision process and approximate dynamic programming models dominate the sequential decision literature, particularly in military MEDEVAC. Prescriptive models support resource allocation, base location, coverage planning, and dispatch optimisation, while predictive and AI/ML-based approaches remain limited but emerging. Key challenges include computational complexity, data uncertainty, policy fragmentation, and ethical concerns. Sequential models reflect dispatch’s dynamic, stochastic nature, where current deployments constrain future resource availability. Priority-aware policies outperform closest-unit rules, but limited real-world validation hinders adoption. Conclusions: This review maps methods and provides evidence-based guidance for researchers and dispatch organisations selecting decision support models. Future opportunities include AI-assisted dispatch, hybrid predictive–prescriptive modelling, real-time adaptive algorithms, sustainability-oriented optimisation, improved helicopter landing zone identification, and standardised ethical and regulatory frameworks.",
+      "corpusId": 291429085,
+      "url": "https://api.semanticscholar.org/CorpusId:291429085"
+    },
+    {
+      "title": "A Framework for Rationing Ventilators and Critical Care Beds During the COVID-19 Pandemic.",
+      "authors": [
+        {
+          "name": "D. White",
+          "id": "33962236"
+        },
+        {
+          "name": "B. Lo",
+          "id": "144754073"
+        }
+      ],
+      "year": 2020,
+      "venue": "Journal of the American Medical Association (JAMA)",
+      "score": 0.9368487638616761,
+      "abstract": "",
+      "corpusId": 214682266,
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/32219367"
+    },
+    {
+      "title": "Disaster Triage Systems for Large-scale Catastrophic Events",
+      "authors": [
+        {
+          "name": "Nathan A. Bostick",
+          "id": "8255843"
+        },
+        {
+          "name": "I. Subbarao",
+          "id": "4417962"
+        },
+        {
+          "name": "F. Burkle",
+          "id": "1942697"
+        },
+        {
+          "name": "Edbert B. Hsu",
+          "id": "2647034"
+        },
+        {
+          "name": "John H. Armstrong",
+          "id": "31640969"
+        },
+        {
+          "name": "J. James",
+          "id": "46636255"
+        }
+      ],
+      "year": 2008,
+      "venue": "Disaster Medicine and Public Health Preparedness",
+      "score": 0.9322638174823745,
+      "abstract": "",
+      "corpusId": 29679768,
+      "url": "https://doi.org/10.1097/DMP.0b013e3181825a2b"
+    },
+    {
+      "title": "Disability Discrimination, Medical Rationing and COVID-19",
+      "authors": [
+        {
+          "name": "Bo Chen",
+          "id": "2152689705"
+        },
+        {
+          "name": "D. McNamara",
+          "id": "90598175"
+        }
+      ],
+      "year": 2020,
+      "venue": "Asian Bioethics Review",
+      "score": 0.9284358714211237,
+      "abstract": "The current public health crisis has exposed deep cracks in social equality and justice for marginalised and vulnerable communities around the world. The reported rise in the number of ‘do not resuscitate’ orders being imposed on people with disabilities has caused particular concerns from a human rights perspective. While the evidence of this is contested, this article will consider the human rights implications at stake and the dangers associated with using ‘quality of life’ measures as determinant of care in medical decision-making and triage assessments.",
+      "corpusId": 221491058,
+      "url": "https://api.semanticscholar.org/CorpusId:221491058"
+    }
+  ]
+}

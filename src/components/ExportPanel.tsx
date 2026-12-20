@@ -1,4 +1,4 @@
-import { CheckCircle2, Code2, Download, FileCode, FileText, Loader2 } from 'lucide-react';
+import { CheckCircle2, Code2, Download, ExternalLink, FileCode, FileText, Loader2 } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { FACILITY_BLUEPRINTS } from '../data/blueprints';
 import {
@@ -274,6 +274,24 @@ export function ExportPanel() {
                   </li>
                 ))}
               </ul>
+            </div>
+
+            <div className="border border-hairline bg-white p-5">
+              <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.1em] text-lapis">
+                Standalone Static HTML5 / AJAX Edition
+              </p>
+              <p className="mt-2 font-serif text-xs leading-relaxed text-stone">
+                Open the self-contained animated Century Replayed scientific paper running natively on HTML5, SVG animations, and asynchronous JSON fetch() calls.
+              </p>
+              <a
+                href="/static-paper/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex w-full items-center justify-center gap-2 border border-lapis px-4 py-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.1em] text-lapis transition-colors hover:bg-lapis hover:text-white"
+              >
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Launch /static-paper/index.html</span>
+              </a>
             </div>
           </div>
         </aside>

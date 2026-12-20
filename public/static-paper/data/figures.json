@@ -1,0 +1,103 @@
+{
+  "volumeVIIFigures": [
+    { "id": "FIG. 1", "title": "HSPA End-to-End Deterministic Architecture", "domain": "HSPA / RIGOR / SAE", "layer": "System Blueprint" },
+    { "id": "FIG. 2", "title": "RIGOR 8-Stage Verification Pipeline", "domain": "HSPA / RIGOR / SAE", "layer": "Process Flow" },
+    { "id": "FIG. 3", "title": "Zero-Deadlock Concurrency State Machine", "domain": "HSPA / RIGOR / SAE", "layer": "Formal Verification" },
+    { "id": "FIG. 4", "title": "Deterministic Replay Memory Layout", "domain": "HSPA / RIGOR / SAE", "layer": "Systems Engineering" },
+    { "id": "FIG. 5", "title": "SAE Anomaly Envelope Classification Matrix", "domain": "HSPA / RIGOR / SAE", "layer": "Analytics" },
+    { "id": "FIG. 6", "title": "Multi-Core DAG Scheduling Gantt Trace", "domain": "HSPA / RIGOR / SAE", "layer": "Performance" },
+    { "id": "FIG. 7", "title": "1k vs. 10k Node Latency Log-Log Curve (52× Speedup)", "domain": "HSPA / RIGOR / SAE", "layer": "Benchmark" },
+    { "id": "FIG. 8", "title": "Fault-Injection Containment Boundary", "domain": "HSPA / RIGOR / SAE", "layer": "Resilience" },
+    { "id": "FIG. 9", "title": "Throughput Scaling Under Burst Contention", "domain": "HSPA / RIGOR / SAE", "layer": "Benchmark" },
+    { "id": "FIG. 10", "title": "Audit Digest Checkpoint Cadence", "domain": "HSPA / RIGOR / SAE", "layer": "Observability" },
+    { "id": "FIG. 11", "title": "GWAS Quality-Control Filtering Funnel", "domain": "GWAS / PRS / Bio", "layer": "Bioinformatics" },
+    { "id": "FIG. 12", "title": "Manhattan Plot Signal Stratification", "domain": "GWAS / PRS / Bio", "layer": "Genomics" },
+    { "id": "FIG. 13", "title": "Polygenic Risk Score (PRS) Calibration Curve", "domain": "GWAS / PRS / Bio", "layer": "Risk Modeling" },
+    { "id": "FIG. 14", "title": "Linkage Disequilibrium (LD) Clumping Matrix", "domain": "GWAS / PRS / Bio", "layer": "Genomics" },
+    { "id": "FIG. 15", "title": "PCA Ancestry Stratification Scatter", "domain": "GWAS / PRS / Bio", "layer": "Population Genetics" },
+    { "id": "FIG. 16", "title": "Genomic Re-Identification Decay (K ≥ 50 SNPs)", "domain": "GWAS / PRS / Bio", "layer": "Privacy Theory" },
+    { "id": "FIG. 17", "title": "Differential Privacy ε-Budget Tradeoff", "domain": "GWAS / PRS / Bio", "layer": "Privacy Theory" },
+    { "id": "FIG. 18", "title": "Federated Cohort Aggregation Topology", "domain": "GWAS / PRS / Bio", "layer": "Architecture" },
+    { "id": "FIG. 19", "title": "Zero Trust Network Segmentation (SP 800-207)", "domain": "PQC / Custody", "layer": "Security" },
+    { "id": "FIG. 20", "title": "ML-KEM-1024 Encapsulation Handshake (FIPS 203)", "domain": "PQC / Custody", "layer": "Cryptography" },
+    { "id": "FIG. 21", "title": "ML-DSA-87 Signature Lifecycle (FIPS 204)", "domain": "PQC / Custody", "layer": "Cryptography" },
+    { "id": "FIG. 22", "title": "PQC-CoWFS Copy-on-Write Merkle DAG Structure", "domain": "PQC / Custody", "layer": "Storage" },
+    { "id": "FIG. 23", "title": "Tamper Propagation in Woven DAG vs. Tree", "domain": "PQC / Custody", "layer": "Forensics" },
+    { "id": "FIG. 24", "title": "RFC 9162 Transparency Log Blockchain Anchor", "domain": "PQC / Custody", "layer": "Attestation" },
+    { "id": "FIG. 25", "title": "PostgreSQL ER Schema: cases, documents, events, prs_results", "domain": "Data Schema", "layer": "Relational Model" }
+  ],
+  "zincStrategies": [
+    {
+      "id": "ZN-1",
+      "name": "T22-Zn²⁺ Entry-Blocking Peptides",
+      "target": "CXCR4 Co-receptor",
+      "mechanism": "Steric & electrostatic interference preventing viral envelope fusion without altering host DNA.",
+      "epistemic": "MODEL / SIMULATION"
+    },
+    {
+      "id": "ZN-2",
+      "name": "Precursor NCp9 / NCp15 Zinc-Finger Chelators",
+      "target": "Gag Nucleocapsid CCHC Motifs",
+      "mechanism": "Selective ejection of structural Zn²⁺ ions destabilizes RNA packaging and nascent virion assembly.",
+      "epistemic": "MODEL / SIMULATION"
+    },
+    {
+      "id": "ZN-3",
+      "name": "Lysosomal Zn²⁺ Dendritic-Cell Vaccines",
+      "target": "Antigen-Presenting Pathway",
+      "mechanism": "Modulates phagolysosomal protease pacing to improve MHC epitope cross-presentation.",
+      "epistemic": "PROPOSAL"
+    },
+    {
+      "id": "ZN-4",
+      "name": "Zn²⁺ + LRA Shock-and-Kill Synergy",
+      "target": "Latent Proviral Reservoir",
+      "mechanism": "Pairs latency reversal agents with zinc-mediated stress sensitization in infected cells.",
+      "epistemic": "MODEL / SIMULATION"
+    },
+    {
+      "id": "ZN-5",
+      "name": "Non-Nuclease Zinc-Finger Proteins (2LTRZFP / KZFP)",
+      "target": "Proviral LTR Promoter",
+      "mechanism": "Transcriptional repression via chromatin recruitment without inducing double-strand DNA breaks.",
+      "epistemic": "MODEL / SIMULATION"
+    }
+  ],
+  "petitionsCyberMatrix": [
+    {
+      "id": "PET-1",
+      "title": "Petition No. 1 — Biometric & Neurogenetic Chain of Custody",
+      "standards": "NIST SP 800-86, ISO/IEC 27037, FRE 902(13)–(14)",
+      "coreQuestion": "Whether forensic records lacking cryptographic hash provenance satisfy constitutional reliability thresholds.",
+      "scholarshipLink": "Treats docket record as empirical test of immutable audit trails and hash-chain admissibility."
+    },
+    {
+      "id": "PET-2",
+      "title": "Petition No. 2 — Post-Quantum Protection for Long-Horizon Records",
+      "standards": "FIPS 203/204/205, Mosca X + Y > Z, HIPAA SP 800-66 Rev. 2",
+      "coreQuestion": "Whether lifetime genomic/medical disclosures require quantum-resistant encryption prior to CRQC arrival.",
+      "scholarshipLink": "Applies Mosca’s Inequality and K ≥ 50 SNP uniqueness curve to judicial record retention."
+    },
+    {
+      "id": "PET-3",
+      "title": "Petition No. 3 — Algorithmic Evidence & Daubert Reliability",
+      "standards": "FRE 702 (Daubert), NIST SP 800-22, Deterministic Replay",
+      "coreQuestion": "Whether unverified black-box analytical scores may displace peer-reviewed reproducible verification.",
+      "scholarshipLink": "Requires verifiable deterministic DAG execution and reproducible random-number testing."
+    },
+    {
+      "id": "PET-4",
+      "title": "Petition No. 4 — CJIS Access Control & Consent-Decree Accountability",
+      "standards": "FBI CJIS Policy, NIST SP 800-207 (Zero Trust), 2016 DOJ BPD Decree",
+      "coreQuestion": "Whether institutional database access without least-privilege Zero Trust violates enforceable oversight.",
+      "scholarshipLink": "Maps law-enforcement data governance onto continuous verification and immutable access logs."
+    },
+    {
+      "id": "PET-5",
+      "title": "Petition No. 5 — Public-Record Transparency & Electronic Discovery",
+      "standards": "RFC 9162, Lorraine v. Markel, Pub. L. 117-260, NIST SP 800-57",
+      "coreQuestion": "Whether asymmetric authentication rules deny pro se litigants verifiable parity in electronic courts.",
+      "scholarshipLink": "Demonstrates Merkle transparency logs as a low-cost public standard for docket integrity."
+    }
+  ]
+}

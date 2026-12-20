@@ -1,0 +1,182 @@
+# Mapping of Existing SCOTUS Petitions to Cybersecurity and Legal-Informatics Scholarship
+
+**Purpose.** This document maps each of the five certiorari petitions in the consolidated Supreme Court submission to (a) the cybersecurity scholarship it engages, (b) the legal-informatics scholarship it engages, and (c) the specific dissertation chapter in which the petition's facts and arguments are used as data.
+
+**Why this matters.** The petitions are advocacy documents. The dissertation is a research document. The petitions can be used as data in the dissertation; they cannot be used as the dissertation itself. This mapping shows the committee how the petitions are integrated into the dissertation's empirical and analytical structure.
+
+**Note on confidentiality.** The author's name and the docket numbers are public record (PACER). The petitions are public record. The dissertation manuscript will use the docket numbers and the petitioner designation; the author's personal identifying information will appear only in the curriculum vitae and in the cover letter, in accordance with the standard practice of autoethnographic dissertation manuscripts.
+
+---
+
+## Petition 1 — Neurogenetic Accommodation & APA Arbitrary-and-Capricious Review
+
+**Forum:** Supreme Court of the United States, No. 25-1522; underlying judgments in the U.S. Court of Appeals for the Federal Circuit and the U.S. Court of Appeals for the Fourth Circuit (Nos. 25-1222, 25-1224).
+
+**Subject matter.** Whether the categorical exclusion by the SSA and HHS of objective genetic and neuroimaging evidence (PRS, validated neurobiological correlates) from disability determinations constitutes arbitrary-and-capricious agency action under 5 U.S.C. § 706 and a due process violation under the Fifth Amendment. Whether federal courts commit reversible error by failing to grant incidental equitable relief in the form of PQC security, WCAG 2.2-compliant interfaces, and AI/LLM-assisted cognitive interfaces. Whether the "ping-pong" procedural history constitutes a structural denial of access to justice.
+
+**Use in the dissertation.** This is the empirical anchor of Chapter 1 (the autoethnographic case study) and the motivating example for the entire dissertation. The procedural history of this petition is the dissertation's primary source for the structural observation that there is no federal forum for the substantive claim that a federal agency's cryptographic infrastructure does not meet the constitutional minimum for the protection of biometric and neurogenetic data.
+
+**Cybersecurity scholarship engaged.**
+- The **cryptographic chain-of-custody** literature: standards for tamper-evident evidence integrity in regulated environments. *See* NIST SP 800-22, SP 800-57, SP 800-175B; the IETF RFC 9162 (Certificate Transparency) model for hash-linked signed logs.
+- The **harvest-now, decrypt-later (HNDL)** literature: Mosca's inequality (M = N > Q) for cryptographic migration timing. *See* Michele Mosca, *Cybersecurity in a Quantum World*, 33 Phil. Trans. A. 2023 (setting out the inequality that determines when a cryptographic migration is overdue).
+- The **federal PQC migration** literature: OMB M-23-02 ("Migrating to Post-Quantum Cryptography"); the Quantum Computing Cybersecurity Preparedness Act, Pub. L. 117-260; GAO-23-106559 (*Post-Quantum Cryptography: Federal Agencies Must Prepare for Transition*, 2023).
+- The **HIPAA Security Rule** literature: 45 C.F.R. §§ 164.302–164.318; the NIST HIPAA Security Rule Toolkit (SP 800-66 Rev. 2).
+
+**Legal-informatics scholarship engaged.**
+- The **Daubert reliability literature**: *Daubert v. Merrell Dow Pharmaceuticals, Inc.*, 509 U.S. 579 (1993); *General Electric Co. v. Joiner*, 522 U.S. 136 (1997); *Kumho Tire Co. v. Carmichael*, 526 U.S. 137 (1999); Federal Rule of Evidence 702.
+- The **algorithmic evidence literature**: Andrea Roth, *Machine Testimony*, 120 Yale L.J. (2010); Rebecca Wexler, *Life, Liberty, and Trade Secrets*, 73 Stan. L. Rev. (2021); Pauline Kim & Sharion Scott, *Algorithmic Hiring and Anti-Discrimination Law*, 90 U. Chi. L. Rev. (2024, forthcoming).
+- The **genetic privacy literature**: Mark A. Rothstein, *Genetic Privacy in the Courtroom*, 39 J.L. Med. & Ethics (2011); Rothstein & Anderlik, *What is Genetic Discrimination?*, 38 J.L. Med. & Ethics (2010).
+- The **administrative procedure and arbitrary-and-capricious review** literature: *Motor Vehicle Mfrs. Ass'n v. State Farm*, 463 U.S. 29 (1983); *FCC v. Fox Television Stations*, 556 U.S. 502 (2009); *Department of Education v. Brown*, 600 U.S. 551 (2023).
+
+**Specific use.** The procedural history of the petition (the dismissal in the Court of Federal Claims while the in forma pauperis motion was pending; the *Rooker–Coleman* dismissal in the District of Maryland) is the dissertation's primary evidence for the "ping-pong" structural observation in §1.5 of the writing sample.
+
+---
+
+## Petition 2 — Regulatory Taking of Neurogenetic Intellectual Property
+
+**Forum:** Supreme Court of the United States, No. 25-1522; underlying judgments as in Petition 1.
+
+**Subject matter.** Whether the federal government's refusal to permit the use of federally-mandated cognitive accessibility tools (the HARMONI-X system and the OpenSSA Integrity Pipeline), combined with the categorical exclusion of neurogenetic evidence from disability determinations, constitutes a regulatory taking of the petitioner's intangible property interests in his own neurogenetic data under the Fifth Amendment's Takings Clause. Whether the Public Trust Doctrine and the Takings Clause create a vested property right in federally-mandated cognitive accessibility technology. Whether "strategic mootness" through nolle prosequi or administrative termination warrants Supreme Court intervention under the "capable of repetition, yet evading review" doctrine.
+
+**Use in the dissertation.** This petition is used in Chapter 1 (autoethnographic case study) to introduce the *Penn Central* regulatory-takings framework and to motivate the dissertation's argument that the *Daubert* reliability standard is a more promising doctrinal vehicle than the Takings Clause for the underlying claim. The dissertation does not adopt the takings argument; it cites the takings argument as evidence of the doctrinal and procedural difficulty of the underlying claim and as the reason the dissertation seeks a *Daubert* validation route.
+
+**Cybersecurity scholarship engaged.**
+- The **intellectual property in cryptographic inventions** literature: 28 U.S.C. § 1498; the cryptographic invention export-control history; the post-*Bernstein v. United States* line of cases.
+- The **GINA (Genetic Information Nondiscrimination Act, 42 U.S.C. § 2000ff)** literature as a regulatory model for the protection of neurogenetic data.
+- The **Monsanto-line of regulatory-takings cases** involving intangible property: *Ruckelshaus v. Monsanto Co.*, 467 U.S. 986 (1984).
+
+**Legal-informatics scholarship engaged.**
+- The **regulatory-takings literature**: *Penn Central Transp. Co. v. New York City*, 438 U.S. 104 (1978); *Lucas v. South Carolina Coastal Council*, 505 U.S. 1003 (1992); *Tahoe-Sierra Preservation Council, Inc. v. Tahoe Regional Planning Agency*, 535 U.S. 302 (2002).
+- The **strategic mootness / nolle prosequi** literature: the "capable of repetition, yet evading review" doctrine; *Weinberger v. Salfi*, 422 U.S. 749 (1975); the line of cases developing the *Rooker–Coleman* doctrine.
+- The **digital property** literature: the academic debate over whether personal data is a property right, a privacy right, or a hybrid.
+
+**Specific use.** The dissertation uses the takings argument in §1.5 (writing sample) as an example of an alternative doctrinal vehicle that, in the author's view, is less promising than the *Daubert* validation route. The takings argument is mentioned to demonstrate that the dissertation is not a brief in disguise; the dissertation engages the underlying doctrinal landscape and then adopts a specific vehicle.
+
+---
+
+## Petition 3 — The Restraint of Silence as Unlawful Constructive Custody
+
+**Forum:** Supreme Court of the United States; underlying judgments in the U.S. Court of Appeals for the Federal Circuit and the U.S. Court of Appeals for the Fourth Circuit (Nos. 25-1222, 25-1224, 25-4130).
+
+**Subject matter.** Whether the systemic refusal by federal and state actors to provide essential cognitive accommodations (the GovLLM "cognitive ramp" HARMONI-X, WCAG 2.2-compliant interfaces, AI/LLM-assisted cognitive interfaces) to a neurodivergent litigant with a medically and genetically verified impairment (COMT rs4680, FKBP5 rs1360780, PRS of 0.92 for attentional deficits) creates a "Restraint of Silence" constituting "Unlawful Constructive Custody" under 28 U.S.C. § 2241, in violation of the First, Fifth, and Fourteenth Amendments. Whether the federal court's denial of a motion for a "Cognitive-Impact Interface" and subsequent procedural dismissals are final, appealable orders under the "Collateral-Order Doctrine." Whether the "capable of repetition, yet evading review" doctrine applies.
+
+**Use in the dissertation.** This petition is used in Chapter 1 (autoethnographic case study) to introduce the access-to-justice literature and the constructive-custody doctrine. It is not the dissertation's primary data; it is one of five related procedural vehicles. The dissertation uses the constructive-custody argument to motivate Chapter 4 (the *Daubert* Delphi panel), which evaluates the SET ledger as a structural alternative to the case-by-case adjudication of access-to-justice claims.
+
+**Cybersecurity scholarship engaged.**
+- The **accessible cybersecurity infrastructure** literature: WCAG 2.2 conformance; the Section 508 Standards (36 C.F.R. Pt. 1194); the **GAO-23-106559** federal PQC migration report.
+- The **AI/LLM-assisted accessibility** literature: recent work on cognitive ramps and the use of large language models to support executive function in legal proceedings. *See* National Center for State Courts, *AI in the Courts* (2024).
+- The **"harvest-now, decrypt-later" exposure of federal accessibility infrastructure** literature: a sub-literature that the dissertation argues is underdeveloped.
+
+**Legal-informatics scholarship engaged.**
+- The **meaningful access to the courts** literature: *Bounds v. Smith*, 430 U.S. 817 (1977); the line of cases developing the right to meaningful access for pro se and accommodation-needing litigants.
+- The **constructive custody / habeas corpus** literature: *Jones v. Cunningham*, 371 U.S. 236 (1963); the line of cases on the "in custody" requirement of 28 U.S.C. § 2241.
+- The **Collateral Order Doctrine** literature: *Cohen v. Beneficial Industrial Loan Corp.*, 337 U.S. 541 (1949); *Mitchell v. Forsyth*, 472 U.S. 511 (1985); *Will v. Hallock*, 546 U.S. 345 (2006).
+- The **due process in administrative adjudication** literature: *Mathews v. Eldridge*, 424 U.S. 319 (1976); *Goldberg v. Kelly*, 397 U.S. 254 (1970).
+
+**Specific use.** The dissertation uses the constructive-custody argument in §1.5 to illustrate the breadth of the access-to-justice barrier and in §1.7 to motivate the Delphi panel design (Chapter 4).
+
+---
+
+## Petition 4 — Bad Faith Prosecution & Monell Liability
+
+**Forum:** Supreme Court of the United States; underlying judgment in the U.S. Court of Appeals for the Fourth Circuit (No. 25-4130).
+
+**Subject matter.** Whether the "Bad Faith and Harassment" exception to the *Younger* abstention doctrine requires a federal court to enjoin a state criminal prosecution initiated as direct retaliation against a citizen for obtaining a court-ordered Peace Order against state actors or their associates, especially when such prosecution is part of a documented pattern of unconstitutional conduct. Whether a criminal prosecution initiated through a Statement of Charges that knowingly or recklessly omits material, exculpatory facts (specifically that the complaining witnesses were legally barred from contacting the defendant due to a prior Peace Order) constitutes a per se Fourth Amendment violation under *Franks v. Delaware*. Whether municipal liability under *Monell v. Department of Social Services* is established when a police department with a documented history of unconstitutional conduct (DOJ "Pattern or Practice" reports) initiates retaliatory criminal proceedings and systematically uses nolle prosequi to moot federal civil rights claims.
+
+**Use in the dissertation.** This is the petition that most directly engages the criminal justice literature. The dissertation uses it in Chapter 1 to introduce the *Monell* line of cases and the *Franks* line of cases, and in Chapter 4 (the *Daubert* Delphi panel) as one of the synthetic case vignettes (the "vignette variant" in which a PQC-anchored chain-of-custody record is offered in a *Franks* hearing to establish that an exculpatory fact was known to the affiant and omitted from the warrant affidavit).
+
+**Cybersecurity scholarship engaged.**
+- The **chain-of-custody for digital evidence** literature: the Federal Rules of Evidence 901(b)(9) (process or system); the *Lorraine v. Markel* line of digital-evidence cases; the NIST SP 800-86 (Guide to Integrating Forensic Techniques into Incident Response) and the ISO/IEC 27037 standards for digital evidence identification, collection, acquisition, and preservation.
+- The **CJIS Security Policy** literature: the FBI Criminal Justice Information Services (CJIS) Security Policy, which sets the cryptographic baseline for criminal justice information in the United States and is the operational analog of HIPAA for the criminal justice system.
+- The **DOJ "Pattern or Practice" investigations** literature: the 2016 DOJ report on the Baltimore Police Department (the "Baltimore Consent Decree" investigation), which is a primary source for the dissertation's discussion of municipal liability for unconstitutional policing practices.
+
+**Legal-informatics scholarship engaged.**
+- The **Franks v. Delaware** line of cases: *Franks v. Delaware*, 438 U.S. 154 (1978); the standards for probable cause and the materiality of omissions in warrant affidavits.
+- The **Monell municipal liability** literature: *Monell v. Department of Social Services*, 436 U.S. 658 (1978); *City of Canton v. Harris*, 489 U.S. 378 (1989); *City of Los Angeles v. Lyons*, 461 U.S. 95 (1983).
+- The **Younger abstention** literature: *Younger v. Harris*, 401 U.S. 37 (1971); *Dombrowski v. Pfister*, 380 U.S. 479 (1965); the "Bad Faith and Harassment" exception.
+- The **strategic mootness** literature: the "capable of repetition, yet evading review" doctrine; the *Rooker–Coleman* doctrine; the nolle prosequi line of state-procedure cases.
+
+**Specific use.** The dissertation uses this petition in Chapter 4 (Delphi panel) as the empirical hook for one of the synthetic case vignettes. The vignette is constructed so that a SET-anchored chain-of-custody record is offered to establish the chain of custody for digital evidence of the omission.
+
+---
+
+## Petition 5 — Status-Based Criminalization of Neurogenetic Disability
+
+**Forum:** Supreme Court of the United States; underlying judgments as in Petition 3.
+
+**Subject matter.** Whether the criminalization of behaviors that are direct, non-volitional manifestations of a medically and genetically verified neurodevelopmental disability (COMT rs4680, FKBP5 rs1360780, PRS of 0.92 for attentional deficits) constitutes unconstitutional status-based criminalization under the Eighth Amendment (*Robinson v. California*) and the Due Process and Equal Protection Clauses of the Fourteenth Amendment. Whether the systemic refusal to provide essential cognitive accommodations (the GovLLM "cognitive ramp" HARMONI-X, WCAG 2.2-compliant interfaces, AI/LLM-assisted cognitive interfaces), thereby exacerbating the criminalization of non-volitional behaviors, constitutes cruel and unusual punishment and a denial of meaningful access to the courts.
+
+**Use in the dissertation.** This is the petition that most directly engages the substantive criminal law literature (criminalization of status) and the neuroethics literature. The dissertation uses it in Chapter 1 to introduce the *Robinson v. California* line of cases and the *Powell v. Texas* line of cases, and in Chapter 4 as the empirical hook for the "volitional control" synthetic vignette (in which a SET-anchored record of biometric and neurogenetic evidence is offered to establish the absence of volitional control in a criminal proceeding).
+
+**Cybersecurity scholarship engaged.**
+- The **biometric evidence in criminal proceedings** literature: the *Daubert* admissibility of biometric evidence (fingerprint, voice, gait, facial recognition); the recent literature on the reliability of probabilistic biometric evidence.
+- The **CJIS Security Policy** literature (as in Petition 4).
+- The **forensic biometric standards** literature: the National Institute of Standards and Technology Organization of Scientific Area Committees (OSAC) Forensic Science Standards Board; the OSAC standards on biometric evidence.
+
+**Legal-informatics scholarship engaged.**
+- The **status-based criminalization literature**: *Robinson v. California*, 370 U.S. 660 (1962); *Powell v. Texas*, 392 U.S. 514 (1968); the line of cases on the criminalization of addiction, mental illness, and intellectual disability.
+- The **insanity defense and volitional control** literature: the *M'Naghten* rule; the Model Penal Code § 2.01 (culpability) and § 2.09 (intoxication); the *Jones v. United States*, 463 U.S. 354 (1983), line of cases on the involuntary commitment of insanity acquittees.
+- The **ADA Title II and the criminal justice system** literature: *Pennsylvania Department of Corrections v. Yeskey*, 524 U.S. 206 (1998); *Olmstead v. L.C.*, 527 U.S. 581 (1999); the recent literature on the integration mandate in the criminal justice context.
+- The **neuroethics and criminal responsibility** literature: the President's Commission on Law Enforcement and Administration of Justice (1965–1967); the MacArthur Foundation Research Network on Law and Neuroscience; the recent work of Nita Farahany (*The Battle for Your Brain*, 2023).
+
+**Specific use.** The dissertation uses this petition in Chapter 4 as the empirical hook for the "volitional control" synthetic vignette.
+
+---
+
+## Exhibit 4 — Chapter 11 Bankruptcy Petition and Integrated Tucker Act Claim
+
+**Forum:** U.S. Bankruptcy Court, District of Maryland.
+
+**Subject matter.** Voluntary Chapter 11 petition; integrated Tucker Act claim under 28 U.S.C. § 1491 for the SSA's failure to provide cryptographically adequate protection of the claimant's protected health information.
+
+**Use in the dissertation.** This exhibit is used in Chapter 1 (§1.5, the "ping-pong" problem) as evidence of the structural fact that the same substantive claim has been transferred between three federal forums (Court of Federal Claims → Federal Circuit → District of Maryland → Bankruptcy Court) in approximately eighteen months. The exhibit is not the dissertation's primary data; it is a documentary exhibit supporting the Chapter 1 procedural history.
+
+**Cybersecurity scholarship engaged.**
+- The **bankruptcy treatment of cryptographic assets** literature: the UCC Article 9 treatment of cryptographic assets; the *In re Celsius* line of cases; the SEC and CFTC guidance on digital-asset custody.
+- The **bankruptcy treatment of protected health information** literature: the intersection of 11 U.S.C. § 363 (use, sale, or lease of property) and HIPAA in bankruptcy proceedings; the *In re TJX* line of breach-notification cases.
+
+**Legal-informatics scholarship engaged.**
+- The **Chapter 11 plan process** literature: 11 U.S.C. §§ 1121, 1129; the absolute priority rule; the disclosure-statement requirements.
+- The **Tucker Act and bankruptcy** literature: 28 U.S.C. § 1491; the *Shoop v. United States* line of cases on the integration of Tucker Act and bankruptcy remedies.
+
+---
+
+## Exhibit 5 — Consolidated Petitions for Habeas Corpus
+
+**Forum:** U.S. District Court, District of Maryland.
+
+**Subject matter.** 28 U.S.C. § 2254 habeas corpus petitions; ineffective assistance of counsel; status-based claims.
+
+**Use in the dissertation.** This exhibit is used in Chapter 1 as additional evidence of the access-to-justice structural problem. The exhibit is not the dissertation's primary data.
+
+**Cybersecurity scholarship engaged.**
+- The **CJIS Security Policy** literature (as in Petition 4).
+- The **electronic filing and access to habeas records** literature: PACER; CM/ECF; the access-to-justice literature on electronic filing fees.
+
+**Legal-informatics scholarship engaged.**
+- The **AEDPA deferential-review** literature: 28 U.S.C. § 2254(d); *Harrington v. Richter*, 562 U.S. 86 (2011); *Cullen v. Pinholster*, 563 U.S. 170 (2011).
+- The **Strickland ineffective-assistance-of-counsel** literature: *Strickland v. Washington*, 466 U.S. 668 (1984); *Padilla v. Kentucky*, 559 U.S. 356 (2010).
+
+---
+
+## Summary Table
+
+| Petition / Exhibit | Subject Matter | Primary Dissertation Use | Secondary Use |
+|---|---|---|---|
+| Petition 1 | APA / Due Process / neurogenetic exclusion | Chapter 1 §1.5 (ping-pong) | Chapter 4 (Delphi) |
+| Petition 2 | Regulatory taking / neurogenetic IP | Chapter 1 §1.5 (alternative vehicles) | — |
+| Petition 3 | Constructive custody / access to justice | Chapter 1 §1.5 (access-to-justice barrier) | Chapter 4 (Delphi design) |
+| Petition 4 | Bad faith prosecution / Monell / Franks | Chapter 4 (Franks vignette) | Chapter 1 §1.5 |
+| Petition 5 | Status criminalization / volitional control | Chapter 4 (volitional control vignette) | Chapter 1 §1.5 |
+| Exhibit 4 | Chapter 11 / Tucker Act | Chapter 1 §1.5 (ping-pong) | — |
+| Exhibit 5 | Habeas corpus | Chapter 1 §1.5 (access to justice) | — |
+
+**The petitions are integrated into the dissertation as data, not as the dissertation itself. The dissertation's argument is the falsifiable core hypothesis in §1.3 of the writing sample; the petitions provide the empirical anchor for that argument but do not substitute for the empirical and analytical work of Chapters 2, 3, and 4.**
+
+---
+
+## Note on the Five Petitions as a Body of Work
+
+The five petitions, read together, are not five unrelated advocacy documents. They are five procedural vehicles for what is essentially a single substantive claim: that the constitutional and statutory framework for the protection of biometric and neurogenetic data in the federal administrative and criminal justice systems is structurally inadequate, and that the inadequacy produces concrete and recurring procedural barriers for affected litigants. The dissertation does not adjudicate that claim. The dissertation isolates one tractable component of that claim — the cryptographic chain-of-custody component — and subjects it to falsifiable empirical validation. The petitions are the source of the claim; the dissertation is the validation of the chain-of-custody component.
+
+This is the way the dissertation integrates the existing portfolio without becoming the existing portfolio. It is the standard autoethnographic move: take the case as the empirical object, isolate the tractable component, subject the tractable component to falsifiable analysis, and use the analysis to make a defensible scholarly claim.

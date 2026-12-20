@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, it } from 'node:test';
 import { FACILITY_BLUEPRINTS } from '../data/blueprints.ts';
 import { verifyCusip } from './cusip.ts';
@@ -127,5 +129,62 @@ describe('LaTeX & PDF Plan Exporters', () => {
     });
     assert.ok(full.estimatedPages > lean.estimatedPages);
     assert.equal(full.paperLabel, 'US Letter (8.5 × 11 in)');
+  });
+});
+
+describe('Static HTML5 / AJAX Century Paper Integrity', () => {
+  const baseDir = path.resolve(process.cwd(), 'public', 'static-paper');
+  const readJson = (name: string) =>
+    JSON.parse(fs.readFileSync(path.join(baseDir, 'data', name), 'utf8'));
+
+  it('contains Prologue plus Volumes I–VII and complete figure/matrix datasets', () => {
+    const sections = readJson('sections.json');
+    const figures = readJson('figures.json');
+    assert.equal(sections.volumes.length, 8);
+    assert.equal(sections.volumes[0].id, 'prologue');
+    assert.equal(sections.volumes[7].id, 'vol-7');
+    assert.equal(figures.volumeVIIFigures.length, 25);
+    assert.equal(figures.zincStrategies.length, 5);
+    assert.equal(figures.petitionsCyberMatrix.length, 5);
+  });
+
+  it('reconciles exact 13-project trust ledger and 300-rowhouse budget totals', () => {
+    const metrics = readJson('metrics.json');
+    const trustSum = metrics.trustProjects.items.reduce(
+      (acc: number, item: { budgetUsd: number }) => acc + item.budgetUsd,
+      0
+    );
+    assert.equal(trustSum, 628285000);
+    assert.equal(metrics.trustProjects.totalUsd, trustSum);
+
+    const perUnitSum = metrics.rowhouseUnitBudget.lineItems.reduce(
+      (acc: number, item: { costUsd: number }) => acc + item.costUsd,
+      0
+    );
+    assert.equal(perUnitSum, 169950);
+    assert.equal(perUnitSum * metrics.rowhouseUnitBudget.units, 50985000);
+  });
+
+  it('excludes private email addresses from all static paper assets and JSON files', () => {
+    const filesToScan = [
+      'index.html',
+      'styles.css',
+      'app.js',
+      'data/sections.json',
+      'data/metrics.json',
+      'data/figures.json',
+      'data/archive.json',
+    ];
+    for (const rel of filesToScan) {
+      const content = fs.readFileSync(path.join(baseDir, rel), 'utf8');
+      assert.equal(
+        /hotmail\.com|gmail\.com|xaustino@/i.test(content),
+        false,
+        `Unexpected private email detected in ${rel}`
+      );
+    }
+    const archive = readJson('archive.json');
+    assert.equal(archive.umgcKnowledgeMap.totalCourses, 40);
+    assert.equal(archive.umgcKnowledgeMap.totalCredits, 120);
   });
 });
