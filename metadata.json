@@ -1,0 +1,6 @@
+{
+  "name": "Unified Monograph & Energy Infrastructure Archive",
+  "description": "An encyclopedia-grade legal, scientific, and engineering monograph exploring five Supreme Court certiorari petitions, SGML wireframe blueprints for future BESS, QGR, and SMR facilities with microwave relay grid interconnects, peer-reviewed empirical evidence, and client-side formatted PDF and LaTeX export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
